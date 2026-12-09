@@ -220,6 +220,27 @@
             line-height: 1.5;
         }
 
+        /* Nested organization categories */
+
+        .category-block {
+            grid-column: 1 / -1;
+            min-width: 0;
+        }
+
+        .category-heading {
+            margin: 0 0 1rem;
+            color: var(--foreground);
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1rem;
+        }
+
         /* Consortium member directory */
 
         .member-directory {
@@ -325,8 +346,8 @@
 
     <h1>{{ site.Title }}</h1>
 
-    <input id="q" type="search" placeholder="Search companies and documents..." autocomplete="off"
-        aria-label="Search companies and documents">
+    <input id="q" type="search" placeholder="Search organizations, documents and members..." autocomplete="off"
+        aria-label="Search organizations, documents and members">
 
     <span id="count" aria-live="polite"></span>
 
@@ -335,10 +356,93 @@
         {{ range os.ReadDir `documents` }}
         {{ if .IsDir }}
 
-        {{ $company := .Name }}
-        {{ $linksFile := printf `documents/%s/links.yaml` $company }}
+        {{ $topFolder := .Name }}
+        {{ $topPath := printf `documents/%s` $topFolder }}
+        {{ $topEntries := os.ReadDir $topPath }}
+        {{ $hasSubdirectories := false }}
 
-        <section>
+        {{ range $topEntries }}
+        {{ if .IsDir }}
+        {{ $hasSubdirectories = true }}
+        {{ end }}
+        {{ end }}
+
+        {{ if $hasSubdirectories }}
+        <div class="category-block">
+            <h2 class="category-heading">{{ $topFolder }}</h2>
+            <div class="category-grid">
+
+                {{ range $topEntries }}
+                {{ if .IsDir }}
+
+                {{ $company := .Name }}
+                {{ $companyPath := printf `documents/%s/%s` $topFolder $company }}
+                {{ $linksFile := printf `%s/links.yaml` $companyPath }}
+
+                <section class="organization-card">
+                    <h2 class="company-heading">
+                        <picture>
+                            <source srcset="{{ printf `images/%s.webp` $company | relURL }}" type="image/webp">
+                            <source srcset="{{ printf `images/%s.png` $company | relURL }}" type="image/png">
+                            <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
+                                class="company-logo" onerror="this.style.display='none'">
+                        </picture>
+                        {{ $company }}
+                    </h2>
+
+                    <ul>
+                        {{ range os.ReadDir $companyPath }}
+                        {{ if and (not .IsDir) (strings.HasSuffix (lower .Name) `.pdf`) }}
+                        {{ $url := relURL (printf `documents/%s/%s/%s` $topFolder $company .Name) }}
+                        {{ $title := strings.TrimSuffix `.pdf` .Name }}
+                        <li><a href="{{ $url }}">{{ $title }}</a></li>
+                        {{ end }}
+                        {{ end }}
+
+                        {{ if os.FileExists $linksFile }}
+                        {{ $links := transform.Unmarshal (dict `format` `yaml`) (os.ReadFile $linksFile) }}
+                        {{ range $links }}
+                        <li>
+                            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+                            <small>external</small>
+                        </li>
+                        {{ end }}
+                        {{ end }}
+                    </ul>
+
+                    {{ $membersFile := printf `%s/members.yaml` $companyPath }}
+                    {{ if os.FileExists $membersFile }}
+                    {{ $memberGroups := transform.Unmarshal (dict `format` `yaml`) (os.ReadFile $membersFile) }}
+                    <div class="member-directory">
+                        <h3>Consortium members</h3>
+                        {{ range $letter, $names := $memberGroups }}
+                        <div class="member-group">
+                            <div class="member-letter">{{ $letter }}</div>
+                            <ul class="member-list">
+                                {{ range $names }}
+                                <li><span class="member-name">{{ . }}</span></li>
+                                {{ end }}
+                            </ul>
+                        </div>
+                        {{ end }}
+                    </div>
+                    {{ end }}
+                </section>
+
+                {{ end }}
+                {{ end }}
+
+            </div>
+        </div>
+
+        {{ else }}
+
+        {{/* No subdirectories: treat this folder as a regular top-level organization. */}}
+        {{ $company := $topFolder }}
+        {{ $companyPath := $topPath }}
+        {{ $linksFile := printf `%s/links.yaml` $companyPath }}
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="{{ printf `images/%s.webp` $company | relURL }}" type="image/webp">
@@ -346,45 +450,32 @@
                     <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 {{ $company }}
             </h2>
 
             <ul>
-                {{ range os.ReadDir (printf `documents/%s` $company) }}
+                {{ range os.ReadDir $companyPath }}
                 {{ if and (not .IsDir) (strings.HasSuffix (lower .Name) `.pdf`) }}
-
-                {{ $url := relURL (printf `documents/%s/%s` $company .Name) }}
+                {{ $url := relURL (printf `documents/%s` .Name) }}
+                {{/* Build the correct relative path for a top-level organization's PDF. */}}
+                {{ $url = relURL (printf `documents/%s/%s` $company .Name) }}
                 {{ $title := strings.TrimSuffix `.pdf` .Name }}
-
-                <li>
-                    <a href="{{ $url }}">{{ $title }}</a>
-                </li>
-
+                <li><a href="{{ $url }}">{{ $title }}</a></li>
                 {{ end }}
                 {{ end }}
 
                 {{ if os.FileExists $linksFile }}
-
                 {{ $links := transform.Unmarshal (dict `format` `yaml`) (os.ReadFile $linksFile) }}
-
                 {{ range $links }}
-
-                {{ $href := .url }}
-                {{ $label := .title }}
-
                 <li>
-                    <a href="{{ $href }}" target="_blank" rel="noopener noreferrer">
-                        {{ $label }}
-                    </a>
+                    <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
                     <small>external</small>
                 </li>
-
                 {{ end }}
                 {{ end }}
             </ul>
 
-            {{ $membersFile := printf `documents/%s/members.yaml` $company }}
+            {{ $membersFile := printf `%s/members.yaml` $companyPath }}
             {{ if os.FileExists $membersFile }}
             {{ $memberGroups := transform.Unmarshal (dict `format` `yaml`) (os.ReadFile $membersFile) }}
             <div class="member-directory">
@@ -405,6 +496,7 @@
 
         {{ end }}
         {{ end }}
+        {{ end }}
 
     </div>
 
@@ -416,27 +508,25 @@
         (() => {
             const search = document.getElementById('q');
             const companies = document.getElementById('companies');
-            const sections = [...companies.querySelectorAll('section')];
+            const sections = [...companies.querySelectorAll('section.organization-card')];
             const empty = document.getElementById('empty');
             const count = document.getElementById('count');
 
             function filterDocuments() {
                 const query = search.value.trim().toLowerCase();
-
-                let visibleCompanies = 0;
+                let visibleOrganizations = 0;
                 let visibleResults = 0;
 
                 sections.forEach(section => {
                     const heading = section.querySelector('h2');
-                    const company = heading.textContent.trim().toLowerCase();
-
-                    const items = section.querySelectorAll('li');
-                    let hasMatches = false;
+                    const company = heading ? heading.textContent.trim().toLowerCase() : '';
+                    const items = [...section.querySelectorAll('li')];
+                    const organizationMatches = !query || company.includes(query);
+                    let hasMatches = organizationMatches;
 
                     items.forEach(item => {
-                        const matches =
-                            !query ||
-                            company.includes(query) ||
+                        const matches = !query ||
+                            organizationMatches ||
                             item.textContent.toLowerCase().includes(query);
 
                         item.hidden = !matches;
@@ -463,15 +553,18 @@
                     section.hidden = !hasMatches;
 
                     if (hasMatches) {
-                        visibleCompanies++;
+                        visibleOrganizations++;
                     }
                 });
 
-                empty.style.display =
-                    visibleCompanies === 0 ? 'block' : 'none';
+                companies.querySelectorAll('.category-block').forEach(category => {
+                    const hasVisibleOrganizations = [...category.querySelectorAll('section.organization-card')]
+                        .some(section => !section.hidden);
+                    category.hidden = !hasVisibleOrganizations;
+                });
 
-                count.textContent =
-                    `${visibleCompanies} organizations · ${visibleResults} results`;
+                empty.style.display = visibleOrganizations === 0 ? 'block' : 'none';
+                count.textContent = `${visibleOrganizations} organizations · ${visibleResults} results`;
             }
 
             search.addEventListener('input', filterDocuments);

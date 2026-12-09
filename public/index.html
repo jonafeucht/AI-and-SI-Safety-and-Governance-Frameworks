@@ -222,6 +222,27 @@
 
          
 
+        .category-block {
+            grid-column: 1 / -1;
+            min-width: 0;
+        }
+
+        .category-heading {
+            margin: 0 0 1rem;
+            color: var(--foreground);
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1rem;
+        }
+
+         
+
         .member-directory {
             margin-top: 1.5rem;
             padding-top: 1.25rem;
@@ -326,8 +347,8 @@
 
     <h1>AI &amp; SI Safety, Security, Risk Management and Governance Frameworks</h1>
 
-    <input id="q" type="search" placeholder="Search companies and documents..." autocomplete="off"
-        aria-label="Search companies and documents">
+    <input id="q" type="search" placeholder="Search organizations, documents and members..." autocomplete="off"
+        aria-label="Search organizations, documents and members">
 
     <span id="count" aria-live="polite"></span>
 
@@ -340,8 +361,23 @@
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/AMD.webp" type="image/webp">
@@ -349,54 +385,34 @@
                     <img src="/images/AMD.jpg" alt="AMD logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 AMD
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/AMD/corporate-responsibility-report.pdf">corporate-responsibility-report</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/AMD/corporate-responsibility-report.pdf">corporate-responsibility-report</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.amd.com/en/solutions/ai/responsible-ai.html" target="_blank" rel="noopener noreferrer">
-                        AMD Responsible AI
-                    </a>
+                    <a href="https://www.amd.com/en/solutions/ai/responsible-ai.html" target="_blank" rel="noopener noreferrer">AMD Responsible AI</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.amd.com/en/legal/responsible-ai-use-policy.html" target="_blank" rel="noopener noreferrer">
-                        AMD Responsible AI Use Policy
-                    </a>
+                    <a href="https://www.amd.com/en/legal/responsible-ai-use-policy.html" target="_blank" rel="noopener noreferrer">AMD Responsible AI Use Policy</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -408,11 +424,27 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Amazon.webp" type="image/webp">
@@ -420,78 +452,44 @@
                     <img src="/images/Amazon.jpg" alt="Amazon logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Amazon
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Amazon/amazon-fmsf-9-2026.pdf">amazon-fmsf-9-2026</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Amazon/amazon-fmsf-9-2026.pdf">amazon-fmsf-9-2026</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.amazon.science/publications/amazons-frontier-model-safety-framework" target="_blank" rel="noopener noreferrer">
-                        Amazon’s frontier model safety framework
-                    </a>
+                    <a href="https://www.amazon.science/publications/amazons-frontier-model-safety-framework" target="_blank" rel="noopener noreferrer">Amazon’s frontier model safety framework</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.aboutamazon.com/what-we-do/artificial-intelligence-ai/responsible-ai" target="_blank" rel="noopener noreferrer">
-                        Responsible AI
-                    </a>
+                    <a href="https://www.aboutamazon.com/what-we-do/artificial-intelligence-ai/responsible-ai" target="_blank" rel="noopener noreferrer">Responsible AI</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://aws.amazon.com/ai/responsible-ai/" target="_blank" rel="noopener noreferrer">
-                        Responsible AI: From principles to practice
-                    </a>
+                    <a href="https://aws.amazon.com/ai/responsible-ai/" target="_blank" rel="noopener noreferrer">Responsible AI: From principles to practice</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.aboutamazon.com/news/aws/aws-ceo-ai-safety-engineering" target="_blank" rel="noopener noreferrer">
-                        AI safety can’t depend on an emergency brake. It needs better engineering.
-                    </a>
+                    <a href="https://www.aboutamazon.com/news/aws/aws-ceo-ai-safety-engineering" target="_blank" rel="noopener noreferrer">AI safety can’t depend on an emergency brake. It needs better engineering.</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -503,11 +501,33 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Anthropic.webp" type="image/webp">
@@ -515,99 +535,63 @@
                     <img src="/images/Anthropic.jpg" alt="Anthropic logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Anthropic
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Anthropic/Anthropic%e2%80%99s%20Advanced%20AI%20Framework%20.pdf">Anthropic’s Advanced AI Framework </a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Anthropic/Anthropic%e2%80%99s%20Economic%20Policy%20Framework.pdf">Anthropic’s Economic Policy Framework</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Anthropic/Claude%27s%20Constitution.pdf">Claude&#39;s Constitution</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Anthropic/Responsible%20Scaling%20Policy.pdf">Responsible Scaling Policy</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Anthropic/Anthropic%e2%80%99s%20Advanced%20AI%20Framework%20.pdf">Anthropic’s Advanced AI Framework </a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Anthropic/Anthropic%e2%80%99s%20Economic%20Policy%20Framework.pdf">Anthropic’s Economic Policy Framework</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Anthropic/Claude%27s%20Constitution.pdf">Claude&#39;s Constitution</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Anthropic/Responsible%20Scaling%20Policy.pdf">Responsible Scaling Policy</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.anthropic.com/policy-on-the-ai-exponential" target="_blank" rel="noopener noreferrer">
-                        Policy on the AI Exponential
-                    </a>
+                    <a href="https://www.anthropic.com/policy-on-the-ai-exponential" target="_blank" rel="noopener noreferrer">Policy on the AI Exponential</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener noreferrer">
-                        Claude&#39;s Constitution
-                    </a>
+                    <a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener noreferrer">Claude&#39;s Constitution</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener noreferrer">
-                        Anthropic&#39;s Frontier Safety Roadmap
-                    </a>
+                    <a href="https://www.anthropic.com/responsible-scaling-policy/roadmap" target="_blank" rel="noopener noreferrer">Anthropic&#39;s Frontier Safety Roadmap</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -619,11 +603,35 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Apple.webp" type="image/webp">
@@ -631,134 +639,81 @@
                     <img src="/images/Apple.jpg" alt="Apple logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Apple
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Apple/2025-Apple-PCC-SOC-3-Report-11-01-24-to-10-31-25.pdf">2025-Apple-PCC-SOC-3-Report-11-01-24-to-10-31-25</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-02-01-25-to-01-31-26.pdf">2026-Apple-PCC-SOC-3-Report-02-01-25-to-01-31-26</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-05-01-25-to-04-30-26.pdf">2026-Apple-PCC-SOC-3-Report-05-01-25-to-04-30-26</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-08-01-25-to-07-31-26.pdf">2026-Apple-PCC-SOC-3-Report-08-01-25-to-07-31-26</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Apple/Apple%20Intelligence%20Foundation%20Language%20Models%20Tech%20Report%202025.pdf">Apple Intelligence Foundation Language Models Tech Report 2025</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Apple/2025-Apple-PCC-SOC-3-Report-11-01-24-to-10-31-25.pdf">2025-Apple-PCC-SOC-3-Report-11-01-24-to-10-31-25</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-02-01-25-to-01-31-26.pdf">2026-Apple-PCC-SOC-3-Report-02-01-25-to-01-31-26</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-05-01-25-to-04-30-26.pdf">2026-Apple-PCC-SOC-3-Report-05-01-25-to-04-30-26</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Apple/2026-Apple-PCC-SOC-3-Report-08-01-25-to-07-31-26.pdf">2026-Apple-PCC-SOC-3-Report-08-01-25-to-07-31-26</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Apple/Apple%20Intelligence%20Foundation%20Language%20Models%20Tech%20Report%202025.pdf">Apple Intelligence Foundation Language Models Tech Report 2025</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://security.apple.com/documentation/private-cloud-compute/" target="_blank" rel="noopener noreferrer">
-                        Private Cloud Compute Security Guide
-                    </a>
+                    <a href="https://security.apple.com/documentation/private-cloud-compute/" target="_blank" rel="noopener noreferrer">Private Cloud Compute Security Guide</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://security.apple.com/blog/expanding-pcc/" target="_blank" rel="noopener noreferrer">
-                        Expanding Private Cloud Compute — June 2026
-                    </a>
+                    <a href="https://security.apple.com/blog/expanding-pcc/" target="_blank" rel="noopener noreferrer">Expanding Private Cloud Compute — June 2026</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://support.apple.com/de-de/guide/security/welcome/web" target="_blank" rel="noopener noreferrer">
-                        Apple Platform Security
-                    </a>
+                    <a href="https://support.apple.com/de-de/guide/security/welcome/web" target="_blank" rel="noopener noreferrer">Apple Platform Security</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://security.apple.com/blog/pcc-security-research" target="_blank" rel="noopener noreferrer">
-                        Security Research on Private Cloud Compute
-                    </a>
+                    <a href="https://security.apple.com/blog/pcc-security-research" target="_blank" rel="noopener noreferrer">Security Research on Private Cloud Compute</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://security.apple.com/blog/secure-exclaves/" target="_blank" rel="noopener noreferrer">
-                        Secure Exclaves and Ambient Sensing
-                    </a>
+                    <a href="https://security.apple.com/blog/secure-exclaves/" target="_blank" rel="noopener noreferrer">Secure Exclaves and Ambient Sensing</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -770,11 +725,307 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
+            <h2 class="company-heading">
+                <picture>
+                    <source srcset="#ZgotmplZ" type="image/webp">
+                    <source srcset="#ZgotmplZ" type="image/png">
+                    <img src="/images/David%20Sacks.jpg" alt="David Sacks logo"
+                        class="company-logo" onerror="this.style.display='none'">
+                </picture>
+                David Sacks
+            </h2>
+
+            <ul>
+                
+                
+                
+
+                
+                
+                
+                <li>
+                    <a href="https://www.presidency.ucsb.edu/documents/statement-president-elect-donald-j-trump-announcing-the-appointment-david-o-sacks-white" target="_blank" rel="noopener noreferrer">Appointment announcement — White House AI and Crypto Czar (December 5, 2024)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/wp-content/uploads/2025/06/David-Sacks.pdf" target="_blank" rel="noopener noreferrer">White House memorandum — Sacks&#39;s role and limited waiver concerning AI assets (June 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.govinfo.gov/content/pkg/DCPD-202500166/pdf/DCPD-202500166.pdf" target="_blank" rel="noopener noreferrer">Remarks at the signing of the AI executive order — official transcript (January 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.reuters.com/world/us/white-house-ai-czar-sacks-step-down-moves-advisory-role-2026-03-27/" target="_blank" rel="noopener noreferrer">Reuters — David Sacks steps down as AI czar and moves to advisory role (March 27, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://techcrunch.com/2026/03/26/david-sacks-is-done-as-ai-czar-heres-what-hes-doing-instead/" target="_blank" rel="noopener noreferrer">TechCrunch — David Sacks is done as AI czar; what he is doing instead (March 26, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/" target="_blank" rel="noopener noreferrer">White House — President&#39;s Council of Advisors on Science and Technology (PCAST): members, remit and documents</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/01/presidents-council-of-advisors-on-science-and-technology/" target="_blank" rel="noopener noreferrer">Executive Order 14177 — President&#39;s Council of Advisors on Science and Technology (January 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/" target="_blank" rel="noopener noreferrer">White House — Appointments to PCAST; David Sacks named co-chair (March 25, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/" target="_blank" rel="noopener noreferrer">Executive Order 14179 — Removing Barriers to American Leadership in Artificial Intelligence (January 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/" target="_blank" rel="noopener noreferrer">White House — America’s AI Action Plan: announcement (July 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf" target="_blank" rel="noopener noreferrer">America’s AI Action Plan — full White House report (July 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/07/preventing-woke-ai-in-the-federal-government/" target="_blank" rel="noopener noreferrer">Executive Order 14319 — Preventing Woke AI in the Federal Government (July 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/07/promoting-the-export-of-the-american-ai-technology-stack/" target="_blank" rel="noopener noreferrer">Executive Order 14320 — Promoting the Export of the American AI Technology Stack (July 23, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/" target="_blank" rel="noopener noreferrer">Executive Order 14365 — Ensuring a National Policy Framework for Artificial Intelligence (December 11, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/" target="_blank" rel="noopener noreferrer">Executive Order 14434 — Inaugurating the Era of Super Intelligence (September 29, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/" target="_blank" rel="noopener noreferrer">White House fact sheet — President Trump Inaugurates the Era of Super Intelligence (September 29, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/priorities/tech-innovation/" target="_blank" rel="noopener noreferrer">White House — Lead the World in SI: current technology-policy overview</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.si.gov/" target="_blank" rel="noopener noreferrer">SI.gov — America&#39;s Super Intelligence Initiatives</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence" target="_blank" rel="noopener noreferrer">White House Accord on Super Intelligence — Joint Commitment on Frontier Responsibilities (September 29, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://d3i6fh83elv35t.cloudfront.net/static/2026/09/accord.pdf" target="_blank" rel="noopener noreferrer">White House Accord on Super Intelligence — original PDF copy (September 29, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://x.com/WhiteHouse/status/2105292669303791687" target="_blank" rel="noopener noreferrer">The White House on X — post sharing the Accord on Super Intelligence (September 29, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://archive.ph/2026.09.30-014927/https%3A/x.com/DavidSacks/status/2105060520327786914" target="_blank" rel="noopener noreferrer">David Sacks on X — statement about the White House Accord on Super Intelligence (September 29, 2026; archived copy)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force" target="_blank" rel="noopener noreferrer">Department of Justice — launch of the Super Intelligence Task Force (November 5, 2026; related federal SI policy)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance" target="_blank" rel="noopener noreferrer">Department of Justice — Super Intelligence Task Force corporate-compliance guidance (December 3, 2026; related federal SI policy)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.justice.gov/opa/media/1475421/dl?inline=" target="_blank" rel="noopener noreferrer">Department of Justice — corporate-compliance memorandum for companies developing, deploying or using SI (December 3, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=7NBYmLahS5c" target="_blank" rel="noopener noreferrer">CNBC — Full interview with White House AI czar David Sacks on the AI Action Plan (July 24, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=0YWveE5A1P8" target="_blank" rel="noopener noreferrer">CNBC — David Sacks on Trump launching America&#39;s AI Action Plan (July 24, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=h6ZO4tMw8QI" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks on AI existential-risk concerns and regulation (June 2, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=vnlNd-2wPbI" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks on a single national standard for AI regulation (October 9, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=Uho2GupZSgU" target="_blank" rel="noopener noreferrer">a16z — Sacks, Andreessen and Horowitz on how America wins the AI race (November 3, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2026/sessions/conversation-between-david-sacks-and-marc-benioff" target="_blank" rel="noopener noreferrer">World Economic Forum — Conversation between David Sacks and Marc Benioff (January 21, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=Xb6smlRvQBk" target="_blank" rel="noopener noreferrer">World Economic Forum — video of David Sacks and Marc Benioff (January 21, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://a16z.com/podcast/replay-2025-david-sacks-on-ai-crypto-and-americas-technology-future/" target="_blank" rel="noopener noreferrer">a16z — Replay: David Sacks on AI, crypto and America&#39;s technology future (original conversation from 2025; replay July 16, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=i9Ky2UH6c2Q" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks on Anthropic and open-source AI regulation (July 22, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=J0QFTXCabGQ" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks on Anthropic&#39;s proposed AI regulation (August 25, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://opensourceaisummit.org/" target="_blank" rel="noopener noreferrer">Open Source AI Summit — official event page and David Sacks session (September 10–11, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://presidiobitcoin.substack.com/p/david-sacks-on-protecting-open-source" target="_blank" rel="noopener noreferrer">Presidio Bitcoin — transcript: David Sacks on protecting open-source AI (September 18, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=8ox3tcrUpAc" target="_blank" rel="noopener noreferrer">CBS News — Extended interview: David Sacks on AI fears, safety and regulation (September 14, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.cbsnews.com/news/david-sacks-ai-developers-safety-regulation/" target="_blank" rel="noopener noreferrer">CBS News — Sacks says AI developers are responsible for making their technology safe (September 16, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=0ZNF6Jdd9Yo" target="_blank" rel="noopener noreferrer">POLITICO — David Sacks on AI concerns and the administration&#39;s policy approach, Decoded Summit (September 16, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=ZJKs08oU1zg" target="_blank" rel="noopener noreferrer">All-In Podcast — Trump&#39;s Super Intelligence Summit and the AI Safety Accord (October 2, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://ceointerviews.ai/interview/3390648/" target="_blank" rel="noopener noreferrer">TomorrowX Summit — David Sacks on Anthropic, AI safety and a federal AI department (November 21, 2026; transcript)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=L4PNGmOav7U" target="_blank" rel="noopener noreferrer">Bloomberg Tech — Sacks questions Anthropic&#39;s approach to AI safety and regulation (December 1, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://bloomberg.com/news/videos/2026-12-01/sacks-questions-anthropic-s-approach-to-ai-safety-video" target="_blank" rel="noopener noreferrer">Bloomberg — Sacks questions Anthropic&#39;s approach to AI safety (December 1, 2026; article and video)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.axios.com/2025/12/11/trump-signs-executive-order-state-ai-laws" target="_blank" rel="noopener noreferrer">Axios — Trump executive order targeting state AI laws (December 11, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://secureainow.org/press-release/david-sacks-stomps-on-states-rights-with-ai-law-preemption-executive-order/" target="_blank" rel="noopener noreferrer">Alliance for Secure AI — critical response to the AI-law preemption executive order (December 11, 2025)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://x.com/DavidSacks" target="_blank" rel="noopener noreferrer">David Sacks — X profile</a>
+                    <small>external</small>
+                </li>
+                
+                
+            </ul>
+
+            
+            
+        </section>
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="#ZgotmplZ" type="image/webp">
@@ -782,7 +1033,6 @@
                     <img src="/images/Frontier%20Model%20Forum.jpg" alt="Frontier Model Forum logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Frontier Model Forum
             </h2>
 
@@ -792,573 +1042,242 @@
                 
 
                 
-
-                
-
-                
-
                 
                 
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/agents-for-cyber-defense/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Agents for Cyber Defense (September 21, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/agents-for-cyber-defense/" target="_blank" rel="noopener noreferrer">Issue Brief — Agents for Cyber Defense (September 21, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-agents-and-biological-tools-preliminary-risks-and-considerations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Frontier AI Agents and Biological Tools: Preliminary Risks and Considerations (July 31, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-agents-and-biological-tools-preliminary-risks-and-considerations/" target="_blank" rel="noopener noreferrer">Issue Brief — Frontier AI Agents and Biological Tools: Preliminary Risks and Considerations (July 31, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-practices-for-multilingual-evaluations-for-cbrn-and-advanced-cyber-risks/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Emerging Practices for Multilingual Evaluations for CBRN and Advanced Cyber Risks (July 7, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-practices-for-multilingual-evaluations-for-cbrn-and-advanced-cyber-risks/" target="_blank" rel="noopener noreferrer">Issue Brief — Emerging Practices for Multilingual Evaluations for CBRN and Advanced Cyber Risks (July 7, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-security-practices-for-ai-agents/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Emerging Security Practices for AI Agents (June 3, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-security-practices-for-ai-agents/" target="_blank" rel="noopener noreferrer">Issue Brief — Emerging Security Practices for AI Agents (June 3, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/information-sharing-incident-reporting-and-incident-response-for-frontier-ai-risks/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Information Sharing, Incident Reporting, and Incident Response for Frontier AI Risks (May 12, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/information-sharing-incident-reporting-and-incident-response-for-frontier-ai-risks/" target="_blank" rel="noopener noreferrer">Issue Brief — Information Sharing, Incident Reporting, and Incident Response for Frontier AI Risks (May 12, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/issue-brief-adversarial-distillation/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Adversarial Distillation (February 23, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/issue-brief-adversarial-distillation/" target="_blank" rel="noopener noreferrer">Issue Brief — Adversarial Distillation (February 23, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/chain-of-thought-monitorability/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Chain of Thought Monitorability (January 27, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/chain-of-thought-monitorability/" target="_blank" rel="noopener noreferrer">Issue Brief — Chain of Thought Monitorability (January 27, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/preliminary-taxonomy-of-ai-bio-misuse-mitigations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Preliminary Taxonomy of AI-Bio Misuse Mitigations (July 30, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/preliminary-taxonomy-of-ai-bio-misuse-mitigations/" target="_blank" rel="noopener noreferrer">Issue Brief — Preliminary Taxonomy of AI-Bio Misuse Mitigations (July 30, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-biosafety-thresholds/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Frontier AI Biosafety Thresholds (May 12, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-biosafety-thresholds/" target="_blank" rel="noopener noreferrer">Issue Brief — Frontier AI Biosafety Thresholds (May 12, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-reporting-tiers-for-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Preliminary Reporting Tiers for AI-Bio Safety Evaluations (March 18, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-reporting-tiers-for-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">Issue Brief — Preliminary Reporting Tiers for AI-Bio Safety Evaluations (March 18, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-thresholds-for-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Thresholds for Frontier AI Safety Frameworks (February 7, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-thresholds-for-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">Issue Brief — Thresholds for Frontier AI Safety Frameworks (February 7, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Preliminary Taxonomy of AI-Bio Safety Evaluations (December 20, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">Issue Brief — Preliminary Taxonomy of AI-Bio Safety Evaluations (December 20, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-pre-deployment-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Preliminary Taxonomy of Pre-Deployment Frontier AI Safety Evaluations (December 20, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-pre-deployment-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">Issue Brief — Preliminary Taxonomy of Pre-Deployment Frontier AI Safety Evaluations (December 20, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-ai-for-cyber-defense/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — AI for Cyber Defense (November 22, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-ai-for-cyber-defense/" target="_blank" rel="noopener noreferrer">Issue Brief — AI for Cyber Defense (November 22, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-components-of-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Components of Safety Frameworks (November 8, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-components-of-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">Issue Brief — Components of Safety Frameworks (November 8, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/early-best-practices-for-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Early Best Practices for Frontier AI Safety Evaluations (July 31, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/early-best-practices-for-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">Issue Brief — Early Best Practices for Frontier AI Safety Evaluations (July 31, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-foundational-security-practices/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Foundational Security Practices (July 31, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-foundational-security-practices/" target="_blank" rel="noopener noreferrer">Issue Brief — Foundational Security Practices (July 31, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-measuring-training-compute/" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — Measuring Training Compute (May 2, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-measuring-training-compute/" target="_blank" rel="noopener noreferrer">Issue Brief — Measuring Training Compute (May 2, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf" target="_blank" rel="noopener noreferrer">
-                        Issue Brief — What is Red Teaming? (October 24, 2023)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf" target="_blank" rel="noopener noreferrer">Issue Brief — What is Red Teaming? (October 24, 2023)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">
-                        Specification — Jailbreak Rating Framework for Frontier Cyber Risks (November 5, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">Specification — Jailbreak Rating Framework for Frontier Cyber Risks (November 5, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/technical-reports/managing-advanced-cyber-risks-in-frontier-ai-frameworks/" target="_blank" rel="noopener noreferrer">
-                        Technical Report — Managing Advanced Cyber Risks in Frontier AI Frameworks (February 13, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/managing-advanced-cyber-risks-in-frontier-ai-frameworks/" target="_blank" rel="noopener noreferrer">Technical Report — Managing Advanced Cyber Risks in Frontier AI Frameworks (February 13, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/technical-reports/third-party-assessments/" target="_blank" rel="noopener noreferrer">
-                        Technical Report — Third-Party Assessments (August 4, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/third-party-assessments/" target="_blank" rel="noopener noreferrer">Technical Report — Third-Party Assessments (August 4, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-mitigations/" target="_blank" rel="noopener noreferrer">
-                        Technical Report — Frontier Mitigations (June 30, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-mitigations/" target="_blank" rel="noopener noreferrer">Technical Report — Frontier Mitigations (June 30, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/technical-reports/risk-taxonomy-and-thresholds/" target="_blank" rel="noopener noreferrer">
-                        Technical Report — Risk Taxonomy and Thresholds for Frontier AI Frameworks (June 18, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/risk-taxonomy-and-thresholds/" target="_blank" rel="noopener noreferrer">Technical Report — Risk Taxonomy and Thresholds for Frontier AI Frameworks (June 18, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-capability-assessments/" target="_blank" rel="noopener noreferrer">
-                        Technical Report — Frontier Capability Assessments (April 22, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-capability-assessments/" target="_blank" rel="noopener noreferrer">Technical Report — Frontier Capability Assessments (April 22, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/research-updates/frontier-ai-and-nuclear-security/" target="_blank" rel="noopener noreferrer">
-                        Research Update — Frontier AI and Nuclear Security (January 30, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/research-updates/frontier-ai-and-nuclear-security/" target="_blank" rel="noopener noreferrer">Research Update — Frontier AI and Nuclear Security (January 30, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/uploads/2026/03/FMF-Response-to-CAISI-RFI-on-Agentic-Security.pdf" target="_blank" rel="noopener noreferrer">
-                        Public Comment — FMF Response to the US CAISI Request for Information Regarding Security Considerations of AI Agents (March 9, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/uploads/2026/03/FMF-Response-to-CAISI-RFI-on-Agentic-Security.pdf" target="_blank" rel="noopener noreferrer">Public Comment — FMF Response to the US CAISI Request for Information Regarding Security Considerations of AI Agents (March 9, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/uploads/2025/09/FMF-Comments-on-NIST-Outline-of-Draft-TEVV-Standard.pdf" target="_blank" rel="noopener noreferrer">
-                        Public Comment — FMF Comment on NIST Outline of Draft TEVV Standard (September 12, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/uploads/2025/09/FMF-Comments-on-NIST-Outline-of-Draft-TEVV-Standard.pdf" target="_blank" rel="noopener noreferrer">Public Comment — FMF Comment on NIST Outline of Draft TEVV Standard (September 12, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/fmf-response-request-for-information-on-the-development-of-an-ai-action-plan/" target="_blank" rel="noopener noreferrer">
-                        Public Comment — FMF Response to the Request for Information on the Development of an AI Action Plan (March 14, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-response-request-for-information-on-the-development-of-an-ai-action-plan/" target="_blank" rel="noopener noreferrer">Public Comment — FMF Response to the Request for Information on the Development of an AI Action Plan (March 14, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/uploads/2024/12/FMF-US-AISI-Chem-Bio-RFI-Response.pdf" target="_blank" rel="noopener noreferrer">
-                        Public Comment — FMF Comment on US AISI RFI: Safety Considerations for Chemical and/or Biological AI Models (December 3, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/uploads/2024/12/FMF-US-AISI-Chem-Bio-RFI-Response.pdf" target="_blank" rel="noopener noreferrer">Public Comment — FMF Comment on US AISI RFI: Safety Considerations for Chemical and/or Biological AI Models (December 3, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/uploads/2024/11/FMF-Comment-on-NIST-Dual-Use-Report-800-1.pdf" target="_blank" rel="noopener noreferrer">
-                        Public Comment — FMF Response to Managing Misuse Risk for Dual-Use Models, NIST Report 800-1 (September 9, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/uploads/2024/11/FMF-Comment-on-NIST-Dual-Use-Report-800-1.pdf" target="_blank" rel="noopener noreferrer">Public Comment — FMF Response to Managing Misuse Risk for Dual-Use Models, NIST Report 800-1 (September 9, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/testimony/the-ai-security-landscape/" target="_blank" rel="noopener noreferrer">
-                        Public Testimony — House Homeland Security Subcommittee Hearing: The AI Security Landscape (June 4, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/testimony/the-ai-security-landscape/" target="_blank" rel="noopener noreferrer">Public Testimony — House Homeland Security Subcommittee Hearing: The AI Security Landscape (June 4, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments (December 4, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/" target="_blank" rel="noopener noreferrer">Latest News — Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments (December 4, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Introducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats (November 5, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">Latest News — Introducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats (November 5, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/progress-update-fmf-information-sharing-of-frontier-ai-threats-and-vulnerabilities/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Progress Update: FMF Information-Sharing of Frontier AI Threats and Vulnerabilities (February 16, 2026)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/progress-update-fmf-information-sharing-of-frontier-ai-threats-and-vulnerabilities/" target="_blank" rel="noopener noreferrer">Latest News — Progress Update: FMF Information-Sharing of Frontier AI Threats and Vulnerabilities (February 16, 2026)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/annual-letter-from-the-executive-director/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Annual Letter from the Executive Director (December 22, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/annual-letter-from-the-executive-director/" target="_blank" rel="noopener noreferrer">Latest News — Annual Letter from the Executive Director (December 22, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/announcement-of-new-ai-safety-fund-grantees/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Announcement of New AI Safety Fund Grantees (December 11, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/announcement-of-new-ai-safety-fund-grantees/" target="_blank" rel="noopener noreferrer">Latest News — Announcement of New AI Safety Fund Grantees (December 11, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/latest-from-the-fmf-grant-making-to-address-ai-bio-risk-challenges/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Latest from the FMF: Grant-Making to Address AI-Bio Risk Challenges (June 13, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/latest-from-the-fmf-grant-making-to-address-ai-bio-risk-challenges/" target="_blank" rel="noopener noreferrer">Latest News — Latest from the FMF: Grant-Making to Address AI-Bio Risk Challenges (June 13, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmfs-technical-report-series-on-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Introducing the FMF&#39;s Technical Report Series on Frontier AI Safety Frameworks (April 22, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmfs-technical-report-series-on-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">Latest News — Introducing the FMF&#39;s Technical Report Series on Frontier AI Safety Frameworks (April 22, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/fmf-announces-first-of-its-kind-information-sharing-agreement/" target="_blank" rel="noopener noreferrer">
-                        Latest News — FMF Announces First-Of-Its-Kind Information-Sharing Agreement (March 28, 2025)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-announces-first-of-its-kind-information-sharing-agreement/" target="_blank" rel="noopener noreferrer">Latest News — FMF Announces First-Of-Its-Kind Information-Sharing Agreement (March 28, 2025)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/progress-update-advancing-frontier-ai-safety-in-2024-and-beyond/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Progress Update: Advancing Frontier AI Safety in 2024 and Beyond (August 29, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/progress-update-advancing-frontier-ai-safety-in-2024-and-beyond/" target="_blank" rel="noopener noreferrer">Latest News — Progress Update: Advancing Frontier AI Safety in 2024 and Beyond (August 29, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/amazon-and-meta-join-the-frontier-model-forum-to-promote-ai-safety/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Amazon and Meta Join the Frontier Model Forum to Promote AI Safety (May 20, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/amazon-and-meta-join-the-frontier-model-forum-to-promote-ai-safety/" target="_blank" rel="noopener noreferrer">Latest News — Amazon and Meta Join the Frontier Model Forum to Promote AI Safety (May 20, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/ai-safety-fund-initiates-first-round-of-research-grants/" target="_blank" rel="noopener noreferrer">
-                        Latest News — AI Safety Fund Initiates First Round of Research Grants (April 1, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/ai-safety-fund-initiates-first-round-of-research-grants/" target="_blank" rel="noopener noreferrer">Latest News — AI Safety Fund Initiates First Round of Research Grants (April 1, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/fmf-joins-aisic/" target="_blank" rel="noopener noreferrer">
-                        Latest News — FMF Joins USAISI Consortium as a Founding Member (February 8, 2024)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-joins-aisic/" target="_blank" rel="noopener noreferrer">Latest News — FMF Joins USAISI Consortium as a Founding Member (February 8, 2024)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/year-in-review/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Year in Review: Building a Safer Future Together (December 21, 2023)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/year-in-review/" target="_blank" rel="noopener noreferrer">Latest News — Year in Review: Building a Safer Future Together (December 21, 2023)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/announcing-chris-meserole/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Anthropic, Google, Microsoft &amp; OpenAI Announce Executive Director of the Frontier Model Forum (October 25, 2023)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/announcing-chris-meserole/" target="_blank" rel="noopener noreferrer">Latest News — Anthropic, Google, Microsoft &amp; OpenAI Announce Executive Director of the Frontier Model Forum (October 25, 2023)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.frontiermodelforum.org/updates/announcing-the-frontier-model-forum/" target="_blank" rel="noopener noreferrer">
-                        Latest News — Introducing the Frontier Model Forum (July 26, 2023)
-                    </a>
+                    <a href="https://www.frontiermodelforum.org/updates/announcing-the-frontier-model-forum/" target="_blank" rel="noopener noreferrer">Latest News — Introducing the Frontier Model Forum (July 26, 2023)</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -1370,11 +1289,37 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Google.webp" type="image/webp">
@@ -1382,145 +1327,89 @@
                     <img src="/images/Google.jpg" alt="Google logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Google
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Google/Frontier%20Safety%20Framework%202.0.pdf">Frontier Safety Framework 2.0</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Google/ai-rmf-rfi-0105.pdf">ai-rmf-rfi-0105</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Google/frontier-safety-framework_3-1.pdf">frontier-safety-framework_3-1</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Google/frontier-safety-framework_3.pdf">frontier-safety-framework_3</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Google/fsf-technical-report.pdf">fsf-technical-report</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Google/gdm-ai-control-roadmap.pdf">gdm-ai-control-roadmap</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Google/Frontier%20Safety%20Framework%202.0.pdf">Frontier Safety Framework 2.0</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Google/ai-rmf-rfi-0105.pdf">ai-rmf-rfi-0105</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Google/frontier-safety-framework_3-1.pdf">frontier-safety-framework_3-1</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Google/frontier-safety-framework_3.pdf">frontier-safety-framework_3</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Google/fsf-technical-report.pdf">fsf-technical-report</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Google/gdm-ai-control-roadmap.pdf">gdm-ai-control-roadmap</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://deepmind.google/blog/securing-the-future-of-ai-agents/" target="_blank" rel="noopener noreferrer">
-                        Securing the future of AI agents
-                    </a>
+                    <a href="https://deepmind.google/blog/securing-the-future-of-ai-agents/" target="_blank" rel="noopener noreferrer">Securing the future of AI agents</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://saif.google/" target="_blank" rel="noopener noreferrer">
-                        Secure AI Framework (SAIF)
-                    </a>
+                    <a href="https://saif.google/" target="_blank" rel="noopener noreferrer">Secure AI Framework (SAIF)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://deepmind.google/responsibility-and-safety/" target="_blank" rel="noopener noreferrer">
-                        Responsibility and Safety
-                    </a>
+                    <a href="https://deepmind.google/responsibility-and-safety/" target="_blank" rel="noopener noreferrer">Responsibility and Safety</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://ai.google/principles/" target="_blank" rel="noopener noreferrer">
-                        AI Principles
-                    </a>
+                    <a href="https://ai.google/principles/" target="_blank" rel="noopener noreferrer">AI Principles</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://ai.google/safety/" target="_blank" rel="noopener noreferrer">
-                        Google AI Safety
-                    </a>
+                    <a href="https://ai.google/safety/" target="_blank" rel="noopener noreferrer">Google AI Safety</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -1532,11 +1421,25 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/ISO.webp" type="image/webp">
@@ -1544,7 +1447,6 @@
                     <img src="/images/ISO.jpg" alt="ISO logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 ISO
             </h2>
 
@@ -1554,81 +1456,37 @@
                 
 
                 
-
-                
-
-                
-
                 
                 
-
                 <li>
-                    <a href="https://www.iso.org/standard/74296.html" target="_blank" rel="noopener noreferrer">
-                        ISO/IEC 22989:2022 - AI concepts and terminology.
-                    </a>
+                    <a href="https://www.iso.org/standard/74296.html" target="_blank" rel="noopener noreferrer">ISO/IEC 22989:2022 - AI concepts and terminology.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.iso.org/standard/77304.html" target="_blank" rel="noopener noreferrer">
-                        ISO/IEC 23894:2023 - AI-specific risk management guidance.
-                    </a>
+                    <a href="https://www.iso.org/standard/77304.html" target="_blank" rel="noopener noreferrer">ISO/IEC 23894:2023 - AI-specific risk management guidance.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener noreferrer">
-                        ISO/IEC 42001:2023 - AI management systems: governance, accountability, risk controls and continual improvement.
-                    </a>
+                    <a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener noreferrer">ISO/IEC 42001:2023 - AI management systems: governance, accountability, risk controls and continual improvement.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.iso.org/standard/42005" target="_blank" rel="noopener noreferrer">
-                        ISO/IEC 42005:2025 - AI system impact assessments, including intended and unintended effects.
-                    </a>
+                    <a href="https://www.iso.org/standard/42005" target="_blank" rel="noopener noreferrer">ISO/IEC 42005:2025 - AI system impact assessments, including intended and unintended effects.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.iso.org/standard/42006" target="_blank" rel="noopener noreferrer">
-                        ISO/IEC 42006:2025 - Requirements for organizations auditing and certifying AI management systems.
-                    </a>
+                    <a href="https://www.iso.org/standard/42006" target="_blank" rel="noopener noreferrer">ISO/IEC 42006:2025 - Requirements for organizations auditing and certifying AI management systems.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.iso.org/standard/85546.html" target="_blank" rel="noopener noreferrer">
-                        ISO 24165-1:2025 - Digital token identifier (DTI) — Registration, assignment and structure
-                    </a>
+                    <a href="https://www.iso.org/standard/85546.html" target="_blank" rel="noopener noreferrer">ISO 24165-1:2025 - Digital token identifier (DTI) — Registration, assignment and structure</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -1640,11 +1498,33 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Meta.webp" type="image/webp">
@@ -1652,7 +1532,6 @@
                     <img src="/images/Meta.jpg" alt="Meta logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Meta
             </h2>
 
@@ -1661,69 +1540,44 @@
                 
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Meta/Meta_Advanced-AI-Scaling-Framework-v2.pdf">Meta_Advanced-AI-Scaling-Framework-v2</a></li>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Meta/meta-superintelligence-scaling-framework.pdf">meta-superintelligence-scaling-framework</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Meta/muse-spark-safety-and-preparedness-report.pdf">muse-spark-safety-and-preparedness-report</a></li>
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Meta/Meta_Advanced-AI-Scaling-Framework-v2.pdf">Meta_Advanced-AI-Scaling-Framework-v2</a>
-                </li>
-
-                
-                
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Meta/meta-superintelligence-scaling-framework.pdf">meta-superintelligence-scaling-framework</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Meta/muse-spark-safety-and-preparedness-report.pdf">muse-spark-safety-and-preparedness-report</a>
-                </li>
-
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://research.meta.ai/blog/developing-capable-models-responsibly" target="_blank" rel="noopener noreferrer">
-                        Meta Superintelligence Scaling Framework
-                    </a>
+                    <a href="https://research.meta.ai/blog/developing-capable-models-responsibly" target="_blank" rel="noopener noreferrer">Meta Superintelligence Scaling Framework</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai" target="_blank" rel="noopener noreferrer">
-                        Advanced AI Scaling Framework
-                    </a>
+                    <a href="https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai" target="_blank" rel="noopener noreferrer">Advanced AI Scaling Framework</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -1735,11 +1589,31 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/Microsoft.webp" type="image/webp">
@@ -1747,100 +1621,60 @@
                     <img src="/images/Microsoft.jpg" alt="Microsoft logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 Microsoft
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/Microsoft/AI-Safety-Cant-Wait.pdf">AI-Safety-Cant-Wait</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Microsoft/Microsoft-Frontier-Governance-Framework.pdf">Microsoft-Frontier-Governance-Framework</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Microsoft/Responsible-AI-Transparency-Report-2026.pdf">Responsible-AI-Transparency-Report-2026</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/Microsoft/AI-Safety-Cant-Wait.pdf">AI-Safety-Cant-Wait</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Microsoft/Microsoft-Frontier-Governance-Framework.pdf">Microsoft-Frontier-Governance-Framework</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/Microsoft/Responsible-AI-Transparency-Report-2026.pdf">Responsible-AI-Transparency-Report-2026</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.microsoft.com/ai/principles-and-approach" target="_blank" rel="noopener noreferrer">
-                        Internal requirements for developing and deploying AI, including risk assessment, human oversight, testing and monitoring.
-                    </a>
+                    <a href="https://www.microsoft.com/ai/principles-and-approach" target="_blank" rel="noopener noreferrer">Internal requirements for developing and deploying AI, including risk assessment, human oversight, testing and monitoring.</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.microsoft.com/en/ai/responsible-ai" target="_blank" rel="noopener noreferrer">
-                        Responsible AI at Microsoft
-                    </a>
+                    <a href="https://www.microsoft.com/en/ai/responsible-ai" target="_blank" rel="noopener noreferrer">Responsible AI at Microsoft</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.microsoft.com/en-us/corporate-responsibility/topics/responsible-ai/reports/transparency-report/" target="_blank" rel="noopener noreferrer">
-                        Responsible AI Transparency Report 2026
-                    </a>
+                    <a href="https://www.microsoft.com/en-us/corporate-responsibility/topics/responsible-ai/reports/transparency-report/" target="_blank" rel="noopener noreferrer">Responsible AI Transparency Report 2026</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">
-                        AI safety can’t wait. We need bold action now to protect the public
-                    </a>
+                    <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener noreferrer">AI safety can’t wait. We need bold action now to protect the public</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -1852,11 +1686,41 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/NIST.webp" type="image/webp">
@@ -1864,143 +1728,95 @@
                     <img src="/images/NIST.jpg" alt="NIST logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 NIST
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/NIST/AI%20RMF%20Concept%20Paper_13Dec2021_posted.pdf">AI RMF Concept Paper_13Dec2021_posted</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/AI%20RMF_RFI%20Summary%20Report.pdf">AI RMF_RFI Summary Report</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/AI-RMF-1stdraft.pdf">AI-RMF-1stdraft</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/AI_RMF_2nd_draft.pdf">AI_RMF_2nd_draft</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/NIST.AI.100-1.jpn.pdf">NIST.AI.100-1.jpn</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/NIST.AI.100-1.pdf">NIST.AI.100-1</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/NIST.AI.600-1.pdf">NIST.AI.600-1</a></li>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/NIST/taxonomy_AI_risks.pdf">taxonomy_AI_risks</a></li>
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/NIST/AI%20RMF%20Concept%20Paper_13Dec2021_posted.pdf">AI RMF Concept Paper_13Dec2021_posted</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/AI%20RMF_RFI%20Summary%20Report.pdf">AI RMF_RFI Summary Report</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/AI-RMF-1stdraft.pdf">AI-RMF-1stdraft</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/AI_RMF_2nd_draft.pdf">AI_RMF_2nd_draft</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/NIST.AI.100-1.jpn.pdf">NIST.AI.100-1.jpn</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/NIST.AI.100-1.pdf">NIST.AI.100-1</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/NIST.AI.600-1.pdf">NIST.AI.600-1</a>
-                </li>
-
-                
-                
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/NIST/taxonomy_AI_risks.pdf">taxonomy_AI_risks</a>
-                </li>
-
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">
-                        AI Risk Management Framework
-                    </a>
+                    <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">AI Risk Management Framework</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nist.gov/itl/ai-risk-management-framework/comments-received-rfi-artificial-intelligence-risk-management" target="_blank" rel="noopener noreferrer">
-                        Comments Received for RFI on Artificial Intelligence Risk Management Framework
-                    </a>
+                    <a href="https://www.nist.gov/itl/ai-risk-management-framework/comments-received-rfi-artificial-intelligence-risk-management" target="_blank" rel="noopener noreferrer">Comments Received for RFI on Artificial Intelligence Risk Management Framework</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://airc.nist.gov/technical-reports/" target="_blank" rel="noopener noreferrer">
-                        NIST SI Technical Reports
-                    </a>
+                    <a href="https://airc.nist.gov/technical-reports/" target="_blank" rel="noopener noreferrer">NIST SI Technical Reports</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -2012,11 +1828,27 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="#ZgotmplZ" type="image/webp">
@@ -2024,7 +1856,6 @@
                     <img src="/images/NIST%20AI%20Safety%20Institute%20Consortium.jpg" alt="NIST AI Safety Institute Consortium logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 NIST AI Safety Institute Consortium
             </h2>
 
@@ -2036,69 +1867,32 @@
                 
 
                 
-
-                
-
-                
-
                 
                 
-
                 <li>
-                    <a href="https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute" target="_blank" rel="noopener noreferrer">
-                        NIST AI Safety Institute Consortium (AISIC)
-                    </a>
+                    <a href="https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute" target="_blank" rel="noopener noreferrer">NIST AI Safety Institute Consortium (AISIC)</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">
-                        NIST Artificial Intelligence
-                    </a>
+                    <a href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">NIST Artificial Intelligence</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">
-                        NIST AI Risk Management Framework
-                    </a>
+                    <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">NIST AI Risk Management Framework</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener noreferrer">
-                        NIST AI Risk Management Framework: Generative AI Profile
-                    </a>
+                    <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener noreferrer">NIST AI Risk Management Framework: Generative AI Profile</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nist.gov/trustworthy-and-responsible-ai" target="_blank" rel="noopener noreferrer">
-                        NIST Trustworthy and Responsible AI
-                    </a>
+                    <a href="https://www.nist.gov/trustworthy-and-responsible-ai" target="_blank" rel="noopener noreferrer">NIST Trustworthy and Responsible AI</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -2664,11 +2458,27 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/NVIDIA.webp" type="image/webp">
@@ -2676,126 +2486,64 @@
                     <img src="/images/NVIDIA.jpg" alt="NVIDIA logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 NVIDIA
             </h2>
 
             <ul>
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/NVIDIA/NVIDIA-Frontier-AI-Risk-Assessment.pdf">NVIDIA-Frontier-AI-Risk-Assessment</a></li>
+                
+                
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/NVIDIA/NVIDIA-Frontier-AI-Risk-Assessment.pdf">NVIDIA-Frontier-AI-Risk-Assessment</a>
-                </li>
-
-                
-                
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://www.nvidia.com/en-us/solutions/ai/agent-safety/" target="_blank" rel="noopener noreferrer">
-                        NVIDIA OpenShell Reference Architecture
-                    </a>
+                    <a href="https://www.nvidia.com/en-us/solutions/ai/agent-safety/" target="_blank" rel="noopener noreferrer">NVIDIA OpenShell Reference Architecture</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/" target="_blank" rel="noopener noreferrer">
-                        (INVESTORS) NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment
-                    </a>
+                    <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/" target="_blank" rel="noopener noreferrer">(INVESTORS) NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://nvidianews.nvidia.com/news/openshell-reference-architecture" target="_blank" rel="noopener noreferrer">
-                        NVIDIA Launches OpenShell Reference Architecture for Safe AI Agents
-                    </a>
+                    <a href="https://nvidianews.nvidia.com/news/openshell-reference-architecture" target="_blank" rel="noopener noreferrer">NVIDIA Launches OpenShell Reference Architecture for Safe AI Agents</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://www.nvidia.com/en-us/solutions/ai/agent-safety/" target="_blank" rel="noopener noreferrer">
-                        NVIDIA Open Agent Safety Platform
-                    </a>
+                    <a href="https://www.nvidia.com/en-us/solutions/ai/agent-safety/" target="_blank" rel="noopener noreferrer">NVIDIA Open Agent Safety Platform</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">
-                        Model Risk Bench
-                    </a>
+                    <a href="https://blogs.nvidia.com/blog/open-model-risk-management-framework/" target="_blank" rel="noopener noreferrer">Model Risk Bench</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://docs.nvidia.com/nemo/guardrails/latest/home" target="_blank" rel="noopener noreferrer">
-                        NVIDIA NeMo Guardrails
-                    </a>
+                    <a href="https://docs.nvidia.com/nemo/guardrails/latest/home" target="_blank" rel="noopener noreferrer">NVIDIA NeMo Guardrails</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://developer.nvidia.com/blog/four-ways-to-deploy-more-secure-ai-agents/" target="_blank" rel="noopener noreferrer">
-                        Four Ways to Deploy More Secure AI Agents
-                    </a>
+                    <a href="https://developer.nvidia.com/blog/four-ways-to-deploy-more-secure-ai-agents/" target="_blank" rel="noopener noreferrer">Four Ways to Deploy More Secure AI Agents</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://research.nvidia.com/ai-security/evaluating-risk-open-weight-models" target="_blank" rel="noopener noreferrer">
-                        Evaluating Risk in Open-Weight Models
-                    </a>
+                    <a href="https://research.nvidia.com/ai-security/evaluating-risk-open-weight-models" target="_blank" rel="noopener noreferrer">Evaluating Risk in Open-Weight Models</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -2807,11 +2555,27 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/OpenAI.webp" type="image/webp">
@@ -2819,32 +2583,25 @@
                     <img src="/images/OpenAI.jpg" alt="OpenAI logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 OpenAI
             </h2>
 
             <ul>
                 
                 
-
-                
-                
-
-                <li>
-                    <a href="/documents/OpenAI/openai-frontier-governance-framework.pdf">openai-frontier-governance-framework</a>
-                </li>
-
                 
                 
                 
-
+                
+                <li><a href="/documents/OpenAI/openai-frontier-governance-framework.pdf">openai-frontier-governance-framework</a></li>
                 
                 
-
-                <li>
-                    <a href="/documents/OpenAI/openai-preparedness-framework-beta.pdf">openai-preparedness-framework-beta</a>
-                </li>
-
+                
+                
+                
+                
+                
+                <li><a href="/documents/OpenAI/openai-preparedness-framework-beta.pdf">openai-preparedness-framework-beta</a></li>
                 
                 
 
@@ -2858,11 +2615,47 @@
         
         
         
+        
 
         
         
+        
+        
 
-        <section>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
                     <source srcset="/images/SpaceXSI.webp" type="image/webp">
@@ -2870,7 +2663,6 @@
                     <img src="/images/SpaceXSI.jpg" alt="SpaceXSI logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-
                 SpaceXSI
             </h2>
 
@@ -2879,119 +2671,82 @@
                 
                 
                 
-
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025-08-20-grok-4-model-card.pdf">2025-08-20-grok-4-model-card</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025-08-20-xai-risk-management-framework.pdf">2025-08-20-xai-risk-management-framework</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025-08-26-grok-code-fast-1-model-card.pdf">2025-08-26-grok-code-fast-1-model-card</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025-09-19-grok-4-fast-model-card.pdf">2025-09-19-grok-4-fast-model-card</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025-12-31-xai-frontier-artificial-intelligence-framework.pdf">2025-12-31-xai-frontier-artificial-intelligence-framework</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/2025.02.20-RMF-Draft.pdf">2025.02.20-RMF-Draft</a></li>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/SpaceXSI/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf">xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916</a></li>
                 
                 
 
+                
+                
+                
                 <li>
-                    <a href="/documents/SpaceXSI/2025-08-20-grok-4-model-card.pdf">2025-08-20-grok-4-model-card</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/2025-08-20-xai-risk-management-framework.pdf">2025-08-20-xai-risk-management-framework</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/2025-08-26-grok-code-fast-1-model-card.pdf">2025-08-26-grok-code-fast-1-model-card</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/2025-09-19-grok-4-fast-model-card.pdf">2025-09-19-grok-4-fast-model-card</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/2025-12-31-xai-frontier-artificial-intelligence-framework.pdf">2025-12-31-xai-frontier-artificial-intelligence-framework</a>
-                </li>
-
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/2025.02.20-RMF-Draft.pdf">2025.02.20-RMF-Draft</a>
-                </li>
-
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-                
-
-                
-                
-
-                <li>
-                    <a href="/documents/SpaceXSI/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf">xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916</a>
-                </li>
-
-                
-                
-
-                
-
-                
-
-                
-
-                
-                
-
-                <li>
-                    <a href="https://spacexsi.com/legal/acceptable-use-policy" target="_blank" rel="noopener noreferrer">
-                        SpaceX Super Intelligence Acceptable Use Policy
-                    </a>
+                    <a href="https://spacexsi.com/legal/acceptable-use-policy" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence Acceptable Use Policy</a>
                     <small>external</small>
                 </li>
-
                 
-
-                
-                
-
                 <li>
-                    <a href="https://spacexsi.com/safety" target="_blank" rel="noopener noreferrer">
-                        SpaceXSI Safety
-                    </a>
+                    <a href="https://spacexsi.com/safety" target="_blank" rel="noopener noreferrer">SpaceXSI Safety</a>
                     <small>external</small>
                 </li>
-
                 
                 
             </ul>
@@ -3000,6 +2755,7 @@
             
         </section>
 
+        
         
         
 
@@ -3013,27 +2769,25 @@
         (() => {
             const search = document.getElementById('q');
             const companies = document.getElementById('companies');
-            const sections = [...companies.querySelectorAll('section')];
+            const sections = [...companies.querySelectorAll('section.organization-card')];
             const empty = document.getElementById('empty');
             const count = document.getElementById('count');
 
             function filterDocuments() {
                 const query = search.value.trim().toLowerCase();
-
-                let visibleCompanies = 0;
+                let visibleOrganizations = 0;
                 let visibleResults = 0;
 
                 sections.forEach(section => {
                     const heading = section.querySelector('h2');
-                    const company = heading.textContent.trim().toLowerCase();
-
-                    const items = section.querySelectorAll('li');
-                    let hasMatches = false;
+                    const company = heading ? heading.textContent.trim().toLowerCase() : '';
+                    const items = [...section.querySelectorAll('li')];
+                    const organizationMatches = !query || company.includes(query);
+                    let hasMatches = organizationMatches;
 
                     items.forEach(item => {
-                        const matches =
-                            !query ||
-                            company.includes(query) ||
+                        const matches = !query ||
+                            organizationMatches ||
                             item.textContent.toLowerCase().includes(query);
 
                         item.hidden = !matches;
@@ -3060,15 +2814,18 @@
                     section.hidden = !hasMatches;
 
                     if (hasMatches) {
-                        visibleCompanies++;
+                        visibleOrganizations++;
                     }
                 });
 
-                empty.style.display =
-                    visibleCompanies === 0 ? 'block' : 'none';
+                companies.querySelectorAll('.category-block').forEach(category => {
+                    const hasVisibleOrganizations = [...category.querySelectorAll('section.organization-card')]
+                        .some(section => !section.hidden);
+                    category.hidden = !hasVisibleOrganizations;
+                });
 
-                count.textContent =
-                    `${visibleCompanies} organizations · ${visibleResults} results`;
+                empty.style.display = visibleOrganizations === 0 ? 'block' : 'none';
+                count.textContent = `${visibleOrganizations} organizations · ${visibleResults} results`;
             }
 
             search.addEventListener('input', filterDocuments);
