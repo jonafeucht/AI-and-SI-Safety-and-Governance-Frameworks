@@ -118,7 +118,7 @@
 
         #companies {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: minmax(0, 1fr);
             gap: 1rem;
         }
 
@@ -222,6 +222,67 @@
 
          
 
+        .member-directory {
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .member-directory h3 {
+            margin: 0 0 0.75rem;
+            color: var(--muted-foreground);
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .member-group {
+            margin-top: 1rem;
+        }
+
+        .member-letter {
+            margin: 0 0 0.35rem;
+            color: var(--muted-foreground);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .member-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+        }
+
+        .member-list li {
+            min-height: 32px;
+            align-items: flex-start;
+        }
+
+        .member-list li::before {
+            margin-top: 0.65rem;
+        }
+
+        .member-list .member-name {
+            min-width: 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .member-group[hidden] {
+            display: none;
+        }
+
+        @media (max-width: 700px) {
+            .member-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+         
+
         #empty {
             display: none;
             padding: 3rem 1rem;
@@ -242,10 +303,6 @@
             h1 {
                 font-size: 1.875rem;
                 margin-bottom: 2rem;
-            }
-
-            #companies {
-                grid-template-columns: 1fr;
             }
 
             section {
@@ -343,6 +400,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -435,6 +495,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -548,6 +611,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -696,6 +762,609 @@
                 
                 
             </ul>
+
+            
+            
+        </section>
+
+        
+        
+        
+
+        
+        
+
+        <section>
+            <h2 class="company-heading">
+                <picture>
+                    <source srcset="#ZgotmplZ" type="image/webp">
+                    <source srcset="#ZgotmplZ" type="image/png">
+                    <img src="/images/Frontier%20Model%20Forum.jpg" alt="Frontier Model Forum logo"
+                        class="company-logo" onerror="this.style.display='none'">
+                </picture>
+
+                Frontier Model Forum
+            </h2>
+
+            <ul>
+                
+                
+                
+
+                
+
+                
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/agents-for-cyber-defense/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Agents for Cyber Defense (September 21, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-agents-and-biological-tools-preliminary-risks-and-considerations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Frontier AI Agents and Biological Tools: Preliminary Risks and Considerations (July 31, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-practices-for-multilingual-evaluations-for-cbrn-and-advanced-cyber-risks/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Emerging Practices for Multilingual Evaluations for CBRN and Advanced Cyber Risks (July 7, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/emerging-security-practices-for-ai-agents/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Emerging Security Practices for AI Agents (June 3, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/information-sharing-incident-reporting-and-incident-response-for-frontier-ai-risks/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Information Sharing, Incident Reporting, and Incident Response for Frontier AI Risks (May 12, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/issue-brief-adversarial-distillation/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Adversarial Distillation (February 23, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/chain-of-thought-monitorability/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Chain of Thought Monitorability (January 27, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/preliminary-taxonomy-of-ai-bio-misuse-mitigations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Preliminary Taxonomy of AI-Bio Misuse Mitigations (July 30, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/issue-briefs/frontier-ai-biosafety-thresholds/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Frontier AI Biosafety Thresholds (May 12, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-reporting-tiers-for-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Preliminary Reporting Tiers for AI-Bio Safety Evaluations (March 18, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-thresholds-for-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Thresholds for Frontier AI Safety Frameworks (February 7, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-ai-bio-safety-evaluations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Preliminary Taxonomy of AI-Bio Safety Evaluations (December 20, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-preliminary-taxonomy-of-pre-deployment-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Preliminary Taxonomy of Pre-Deployment Frontier AI Safety Evaluations (December 20, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-ai-for-cyber-defense/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — AI for Cyber Defense (November 22, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-components-of-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Components of Safety Frameworks (November 8, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/early-best-practices-for-frontier-ai-safety-evaluations/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Early Best Practices for Frontier AI Safety Evaluations (July 31, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-foundational-security-practices/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Foundational Security Practices (July 31, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/issue-brief-measuring-training-compute/" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — Measuring Training Compute (May 2, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/uploads/2023/10/FMF-AI-Red-Teaming.pdf" target="_blank" rel="noopener noreferrer">
+                        Issue Brief — What is Red Teaming? (October 24, 2023)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">
+                        Specification — Jailbreak Rating Framework for Frontier Cyber Risks (November 5, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/managing-advanced-cyber-risks-in-frontier-ai-frameworks/" target="_blank" rel="noopener noreferrer">
+                        Technical Report — Managing Advanced Cyber Risks in Frontier AI Frameworks (February 13, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/third-party-assessments/" target="_blank" rel="noopener noreferrer">
+                        Technical Report — Third-Party Assessments (August 4, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-mitigations/" target="_blank" rel="noopener noreferrer">
+                        Technical Report — Frontier Mitigations (June 30, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/risk-taxonomy-and-thresholds/" target="_blank" rel="noopener noreferrer">
+                        Technical Report — Risk Taxonomy and Thresholds for Frontier AI Frameworks (June 18, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/technical-reports/frontier-capability-assessments/" target="_blank" rel="noopener noreferrer">
+                        Technical Report — Frontier Capability Assessments (April 22, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/research-updates/frontier-ai-and-nuclear-security/" target="_blank" rel="noopener noreferrer">
+                        Research Update — Frontier AI and Nuclear Security (January 30, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/uploads/2026/03/FMF-Response-to-CAISI-RFI-on-Agentic-Security.pdf" target="_blank" rel="noopener noreferrer">
+                        Public Comment — FMF Response to the US CAISI Request for Information Regarding Security Considerations of AI Agents (March 9, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/uploads/2025/09/FMF-Comments-on-NIST-Outline-of-Draft-TEVV-Standard.pdf" target="_blank" rel="noopener noreferrer">
+                        Public Comment — FMF Comment on NIST Outline of Draft TEVV Standard (September 12, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-response-request-for-information-on-the-development-of-an-ai-action-plan/" target="_blank" rel="noopener noreferrer">
+                        Public Comment — FMF Response to the Request for Information on the Development of an AI Action Plan (March 14, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/uploads/2024/12/FMF-US-AISI-Chem-Bio-RFI-Response.pdf" target="_blank" rel="noopener noreferrer">
+                        Public Comment — FMF Comment on US AISI RFI: Safety Considerations for Chemical and/or Biological AI Models (December 3, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/uploads/2024/11/FMF-Comment-on-NIST-Dual-Use-Report-800-1.pdf" target="_blank" rel="noopener noreferrer">
+                        Public Comment — FMF Response to Managing Misuse Risk for Dual-Use Models, NIST Report 800-1 (September 9, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/testimony/the-ai-security-landscape/" target="_blank" rel="noopener noreferrer">
+                        Public Testimony — House Homeland Security Subcommittee Hearing: The AI Security Landscape (June 4, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments (December 4, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Introducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats (November 5, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/progress-update-fmf-information-sharing-of-frontier-ai-threats-and-vulnerabilities/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Progress Update: FMF Information-Sharing of Frontier AI Threats and Vulnerabilities (February 16, 2026)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/annual-letter-from-the-executive-director/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Annual Letter from the Executive Director (December 22, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/announcement-of-new-ai-safety-fund-grantees/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Announcement of New AI Safety Fund Grantees (December 11, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/latest-from-the-fmf-grant-making-to-address-ai-bio-risk-challenges/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Latest from the FMF: Grant-Making to Address AI-Bio Risk Challenges (June 13, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/introducing-the-fmfs-technical-report-series-on-frontier-ai-safety-frameworks/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Introducing the FMF&#39;s Technical Report Series on Frontier AI Safety Frameworks (April 22, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-announces-first-of-its-kind-information-sharing-agreement/" target="_blank" rel="noopener noreferrer">
+                        Latest News — FMF Announces First-Of-Its-Kind Information-Sharing Agreement (March 28, 2025)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/progress-update-advancing-frontier-ai-safety-in-2024-and-beyond/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Progress Update: Advancing Frontier AI Safety in 2024 and Beyond (August 29, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/amazon-and-meta-join-the-frontier-model-forum-to-promote-ai-safety/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Amazon and Meta Join the Frontier Model Forum to Promote AI Safety (May 20, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/ai-safety-fund-initiates-first-round-of-research-grants/" target="_blank" rel="noopener noreferrer">
+                        Latest News — AI Safety Fund Initiates First Round of Research Grants (April 1, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/fmf-joins-aisic/" target="_blank" rel="noopener noreferrer">
+                        Latest News — FMF Joins USAISI Consortium as a Founding Member (February 8, 2024)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/year-in-review/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Year in Review: Building a Safer Future Together (December 21, 2023)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/announcing-chris-meserole/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Anthropic, Google, Microsoft &amp; OpenAI Announce Executive Director of the Frontier Model Forum (October 25, 2023)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.frontiermodelforum.org/updates/announcing-the-frontier-model-forum/" target="_blank" rel="noopener noreferrer">
+                        Latest News — Introducing the Frontier Model Forum (July 26, 2023)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+                
+            </ul>
+
+            
+            
         </section>
 
         
@@ -855,6 +1524,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -960,6 +1632,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -982,6 +1657,8 @@
             </h2>
 
             <ul>
+                
+                
                 
                 
 
@@ -1050,6 +1727,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -1164,6 +1844,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -1321,6 +2004,661 @@
                 
                 
             </ul>
+
+            
+            
+        </section>
+
+        
+        
+        
+
+        
+        
+
+        <section>
+            <h2 class="company-heading">
+                <picture>
+                    <source srcset="#ZgotmplZ" type="image/webp">
+                    <source srcset="#ZgotmplZ" type="image/png">
+                    <img src="/images/NIST%20AI%20Safety%20Institute%20Consortium.jpg" alt="NIST AI Safety Institute Consortium logo"
+                        class="company-logo" onerror="this.style.display='none'">
+                </picture>
+
+                NIST AI Safety Institute Consortium
+            </h2>
+
+            <ul>
+                
+                
+                
+                
+                
+
+                
+
+                
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute" target="_blank" rel="noopener noreferrer">
+                        NIST AI Safety Institute Consortium (AISIC)
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.nist.gov/artificial-intelligence" target="_blank" rel="noopener noreferrer">
+                        NIST Artificial Intelligence
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">
+                        NIST AI Risk Management Framework
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener noreferrer">
+                        NIST AI Risk Management Framework: Generative AI Profile
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+
+                
+                
+
+                <li>
+                    <a href="https://www.nist.gov/trustworthy-and-responsible-ai" target="_blank" rel="noopener noreferrer">
+                        NIST Trustworthy and Responsible AI
+                    </a>
+                    <small>external</small>
+                </li>
+
+                
+                
+            </ul>
+
+            
+            
+            
+            <div class="member-directory">
+                <h3>Consortium members</h3>
+                
+                <div class="member-group">
+                    <div class="member-letter">A</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Adobe, Inc.</span></li>
+                        
+                        <li><span class="member-name">Amazon.com, Inc.</span></li>
+                        
+                        <li><span class="member-name">Anthropic / Anthropic PBC</span></li>
+                        
+                        <li><span class="member-name">Apollo Research</span></li>
+                        
+                        <li><span class="member-name">Apple</span></li>
+                        
+                        <li><span class="member-name">Ardent Management Consulting</span></li>
+                        
+                        <li><span class="member-name">Association For Long Term Existence And Resilience (ALTER)</span></li>
+                        
+                        <li><span class="member-name">Autodesk, Inc.</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">B</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Bank Policy Institute (BPI)</span></li>
+                        
+                        <li><span class="member-name">Baylor College of Medicine</span></li>
+                        
+                        <li><span class="member-name">Beck&#39;s Superior Hybrids</span></li>
+                        
+                        <li><span class="member-name">Beckman Coulter</span></li>
+                        
+                        <li><span class="member-name">Black in AI</span></li>
+                        
+                        <li><span class="member-name">Boeing Company</span></li>
+                        
+                        <li><span class="member-name">BSA | The Software Alliance</span></li>
+                        
+                        <li><span class="member-name">BSI Group America</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">C</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Canva</span></li>
+                        
+                        <li><span class="member-name">Capitol Technology University (CTU)</span></li>
+                        
+                        <li><span class="member-name">Carnegie Mellon University</span></li>
+                        
+                        <li><span class="member-name">Center for a New American Security (CNAS)</span></li>
+                        
+                        <li><span class="member-name">Center For AI Safety (CAIS) / Centre for AI Safety, Inc. (CAIS)</span></li>
+                        
+                        <li><span class="member-name">Center for Democracy and Technology</span></li>
+                        
+                        <li><span class="member-name">Center for Security and Emerging Technology (Georgetown University)</span></li>
+                        
+                        <li><span class="member-name">Centre for the Governance of AI / Centre for Gov AI, Inc.</span></li>
+                        
+                        <li><span class="member-name">Cisco Systems, Inc.</span></li>
+                        
+                        <li><span class="member-name">Citadel AI</span></li>
+                        
+                        <li><span class="member-name">Citigroup</span></li>
+                        
+                        <li><span class="member-name">Civic Hacker LLC</span></li>
+                        
+                        <li><span class="member-name">Cloudflare, Inc</span></li>
+                        
+                        <li><span class="member-name">Coalition for Health AI (CHAI)</span></li>
+                        
+                        <li><span class="member-name">Cohere</span></li>
+                        
+                        <li><span class="member-name">Consumer Technology Association</span></li>
+                        
+                        <li><span class="member-name">Cornell University</span></li>
+                        
+                        <li><span class="member-name">Credo AI</span></li>
+                        
+                        <li><span class="member-name">CrowdStrike</span></li>
+                        
+                        <li><span class="member-name">Cyber Risk Institute</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">D</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Danaher Corporation (formerly DH Diagnostics LLC)</span></li>
+                        
+                        <li><span class="member-name">Dark Wolf Solutions</span></li>
+                        
+                        <li><span class="member-name">Darktrace Holdings LTD</span></li>
+                        
+                        <li><span class="member-name">Deere &amp; Company</span></li>
+                        
+                        <li><span class="member-name">Deloitte</span></li>
+                        
+                        <li><span class="member-name">Digital Environment Research Institute (DERI) (Queen Mary University of London)</span></li>
+                        
+                        <li><span class="member-name">DLA Piper LLP</span></li>
+                        
+                        <li><span class="member-name">Domino Data Lab</span></li>
+                        
+                        <li><span class="member-name">Drexel University</span></li>
+                        
+                        <li><span class="member-name">Duke University</span></li>
+                        
+                        <li><span class="member-name">Duquesne University of the Holy Spirit</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">E</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">EBG Advisors, Inc.</span></li>
+                        
+                        <li><span class="member-name">EDM Council</span></li>
+                        
+                        <li><span class="member-name">ElevenLabs</span></li>
+                        
+                        <li><span class="member-name">Elicit</span></li>
+                        
+                        <li><span class="member-name">Emory University</span></li>
+                        
+                        <li><span class="member-name">Erika Britt Consulting</span></li>
+                        
+                        <li><span class="member-name">Ernst &amp; Young, LLP</span></li>
+                        
+                        <li><span class="member-name">Exponent</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">F</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">FAR AI, Inc.</span></li>
+                        
+                        <li><span class="member-name">Federation of American Scientists</span></li>
+                        
+                        <li><span class="member-name">Financial Services Information Sharing and Analysis Center (FX-ISAC, Inc.)</span></li>
+                        
+                        <li><span class="member-name">FISTA</span></li>
+                        
+                        <li><span class="member-name">Frontier Model Forum</span></li>
+                        
+                        <li><span class="member-name">Future of Privacy Forum</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">G</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">GE Aerospace Research</span></li>
+                        
+                        <li><span class="member-name">General Dynamics Information Technology, Inc.</span></li>
+                        
+                        <li><span class="member-name">George Mason Research Foundation (GMRF)</span></li>
+                        
+                        <li><span class="member-name">Georgia Tech Research Institute</span></li>
+                        
+                        <li><span class="member-name">Gibson, Dunn &amp; Crutcher LLP</span></li>
+                        
+                        <li><span class="member-name">GitHub</span></li>
+                        
+                        <li><span class="member-name">Gladstone AI</span></li>
+                        
+                        <li><span class="member-name">Google</span></li>
+                        
+                        <li><span class="member-name">Gray Swan Security, Inc.</span></li>
+                        
+                        <li><span class="member-name">Guidepost Solutions</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">H</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Hewlett Packard Enterprise Company (HPE)</span></li>
+                        
+                        <li><span class="member-name">Highmark Health</span></li>
+                        
+                        <li><span class="member-name">Hispanic Tech and Telecommunications Partnership (HTTP)</span></li>
+                        
+                        <li><span class="member-name">Hitachi Vantara Federal</span></li>
+                        
+                        <li><span class="member-name">Holistic AI</span></li>
+                        
+                        <li><span class="member-name">Hypergame AI, Inc.</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">I</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">IBM</span></li>
+                        
+                        <li><span class="member-name">Inflection AI</span></li>
+                        
+                        <li><span class="member-name">Information Technology Industry Council (ITI)</span></li>
+                        
+                        <li><span class="member-name">Infosys Limited</span></li>
+                        
+                        <li><span class="member-name">Institute for Defense Analyses</span></li>
+                        
+                        <li><span class="member-name">Institute for Trustworthy AI in Law &amp; Society (George Washington University)</span></li>
+                        
+                        <li><span class="member-name">Institute of Electrical and Electronics Engineers, Incorporated (IEEE)</span></li>
+                        
+                        <li><span class="member-name">Institute of International Finance</span></li>
+                        
+                        <li><span class="member-name">Intel Corporation</span></li>
+                        
+                        <li><span class="member-name">Intertek</span></li>
+                        
+                        <li><span class="member-name">Intuit</span></li>
+                        
+                        <li><span class="member-name">Iowa State University of Science and Technology / Translational AI Center (TrAC)</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">J</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Johns Hopkins University</span></li>
+                        
+                        <li><span class="member-name">JPMorgan Chase</span></li>
+                        
+                        <li><span class="member-name">JSI Telecom</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">K</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Kaiser Foundation Health Plan (KPMG LLP)</span></li>
+                        
+                        <li><span class="member-name">Kitware, Inc.</span></li>
+                        
+                        <li><span class="member-name">Knexus Research</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">L</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">LatticeFlow, AG</span></li>
+                        
+                        <li><span class="member-name">Leela AI, Inc.</span></li>
+                        
+                        <li><span class="member-name">LF AI &amp; Data Foundation</span></li>
+                        
+                        <li><span class="member-name">Lockheed Martin Corporation</span></li>
+                        
+                        <li><span class="member-name">Lumenova AI, Inc.</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">M</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Manatt, Phelps &amp; Phillips</span></li>
+                        
+                        <li><span class="member-name">Massachusetts Institute of Technology (MIT)</span></li>
+                        
+                        <li><span class="member-name">Mastercard</span></li>
+                        
+                        <li><span class="member-name">Merck Sharp and Dohme LLC</span></li>
+                        
+                        <li><span class="member-name">META</span></li>
+                        
+                        <li><span class="member-name">Model Evaluation and Threat Research (METR)</span></li>
+                        
+                        <li><span class="member-name">Microsoft Corporation</span></li>
+                        
+                        <li><span class="member-name">Mill Pond Research</span></li>
+                        
+                        <li><span class="member-name">MITRE Corporation</span></li>
+                        
+                        <li><span class="member-name">MLCommons</span></li>
+                        
+                        <li><span class="member-name">Modulos AG</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">N</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">National Fair Housing Alliance</span></li>
+                        
+                        <li><span class="member-name">National Retail Federation</span></li>
+                        
+                        <li><span class="member-name">New York Public Library</span></li>
+                        
+                        <li><span class="member-name">Northeastern University</span></li>
+                        
+                        <li><span class="member-name">Northrop Grumman Systems Corporation (NGSC)</span></li>
+                        
+                        <li><span class="member-name">NVIDIA Public Sector, Inc.</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">O</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">ObjectSecurity LLC</span></li>
+                        
+                        <li><span class="member-name">Ohio State University</span></li>
+                        
+                        <li><span class="member-name">OpenAI</span></li>
+                        
+                        <li><span class="member-name">OpenPolicy, Inc.</span></li>
+                        
+                        <li><span class="member-name">Oracle</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">P</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Pacific Gas and Electric Company (PG&amp;E)</span></li>
+                        
+                        <li><span class="member-name">Palantir</span></li>
+                        
+                        <li><span class="member-name">Palo Alto Networks, Inc.</span></li>
+                        
+                        <li><span class="member-name">Partnership on AI (PAI)</span></li>
+                        
+                        <li><span class="member-name">Pattern Labs Tech, Inc. (Irregular)</span></li>
+                        
+                        <li><span class="member-name">Prolific</span></li>
+                        
+                        <li><span class="member-name">Price, Waterhouse, Cooper (PwC)</span></li>
+                        
+                        <li><span class="member-name">Purdue University, Governance and Responsible AI Lab (GRAIL)</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">Q</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Qualcomm Incorporated</span></li>
+                        
+                        <li><span class="member-name">Queer in AI</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">R</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">RAND Corporation</span></li>
+                        
+                        <li><span class="member-name">Redwood Research Group</span></li>
+                        
+                        <li><span class="member-name">Regions Bank</span></li>
+                        
+                        <li><span class="member-name">RTI International</span></li>
+                        
+                        <li><span class="member-name">RTX Corporation</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">S</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">SaferAI</span></li>
+                        
+                        <li><span class="member-name">Salesforce, Inc.</span></li>
+                        
+                        <li><span class="member-name">SandboxAQ</span></li>
+                        
+                        <li><span class="member-name">SAS Institute</span></li>
+                        
+                        <li><span class="member-name">Scale AI</span></li>
+                        
+                        <li><span class="member-name">Society of Actuaries Research Institute</span></li>
+                        
+                        <li><span class="member-name">Software &amp; Information Industry Association (SIIA)</span></li>
+                        
+                        <li><span class="member-name">SpaceXAI LLC (d/b/a X.AI Corp)</span></li>
+                        
+                        <li><span class="member-name">SRI International</span></li>
+                        
+                        <li><span class="member-name">State of Kansas, Office of Information Technology Services</span></li>
+                        
+                        <li><span class="member-name">StateRAMP</span></li>
+                        
+                        <li><span class="member-name">Syracuse University</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">T</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">TCG, Inc.</span></li>
+                        
+                        <li><span class="member-name">TELUS</span></li>
+                        
+                        <li><span class="member-name">Texas A&amp;M University</span></li>
+                        
+                        <li><span class="member-name">The Cantellus Group</span></li>
+                        
+                        <li><span class="member-name">The Carl G Grefenstette Center for Ethics at Duquesne University</span></li>
+                        
+                        <li><span class="member-name">The Future of Life Institute (FLI)</span></li>
+                        
+                        <li><span class="member-name">The Future Society</span></li>
+                        
+                        <li><span class="member-name">The Research Foundation for The State University of New York (Buffalo)</span></li>
+                        
+                        <li><span class="member-name">The SUNY Research Foundation at the University at Albany</span></li>
+                        
+                        <li><span class="member-name">The Vanguard Group, Inc.</span></li>
+                        
+                        <li><span class="member-name">TrueLaw</span></li>
+                        
+                        <li><span class="member-name">Trufo</span></li>
+                        
+                        <li><span class="member-name">Trustible</span></li>
+                        
+                        <li><span class="member-name">Trustees of Indiana University</span></li>
+                        
+                        <li><span class="member-name">Two Six Labs, LLC</span></li>
+                        
+                        <li><span class="member-name">Twist Bioscience</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">U</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">UL Research Institutes (ULRI)</span></li>
+                        
+                        <li><span class="member-name">University at Albany, SUNY</span></li>
+                        
+                        <li><span class="member-name">University at Buffalo, Center for Embodied Autonomy and Robotics / Institute for Artificial Intelligence and Data Science</span></li>
+                        
+                        <li><span class="member-name">University of California, Berkeley</span></li>
+                        
+                        <li><span class="member-name">University of Genova, Department of Informatics, Bioengineering, Robotics, and Systems Engineering</span></li>
+                        
+                        <li><span class="member-name">University of Illinois Urbana-Champaign, Information and Intelligence Group</span></li>
+                        
+                        <li><span class="member-name">University of Maryland, College Park</span></li>
+                        
+                        <li><span class="member-name">University of Mississippi</span></li>
+                        
+                        <li><span class="member-name">University of North Carolina, Charlotte</span></li>
+                        
+                        <li><span class="member-name">University of Notre Dame Du Lac</span></li>
+                        
+                        <li><span class="member-name">University of Oklahoma</span></li>
+                        
+                        <li><span class="member-name">University of Pennsylvania</span></li>
+                        
+                        <li><span class="member-name">University of South Carolina, AI Institute</span></li>
+                        
+                        <li><span class="member-name">University of South Dakota</span></li>
+                        
+                        <li><span class="member-name">University of Texas at Austin</span></li>
+                        
+                        <li><span class="member-name">University of Texas at San Antonio (UTSA)</span></li>
+                        
+                        <li><span class="member-name">University of Virginia</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">United States Government</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Cybersecurity and Infrastructure Security Agency, Department of Homeland Security (CISA/DHS)</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">V</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">Vals AI, Inc.</span></li>
+                        
+                        <li><span class="member-name">Virginia Polytechnic Institute and State University (Virginia Tech)</span></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="member-group">
+                    <div class="member-letter">W</div>
+                    <ul class="member-list">
+                        
+                        <li><span class="member-name">West Publishing Corporation (Thomson Reuters)</span></li>
+                        
+                        <li><span class="member-name">Wichita State University, National Institute for Aviation Research</span></li>
+                        
+                        <li><span class="member-name">William Marsh Rice University</span></li>
+                        
+                        <li><span class="member-name">Workday</span></li>
+                        
+                        <li><span class="member-name">World Privacy Forum</span></li>
+                        
+                    </ul>
+                </div>
+                
+            </div>
+            
         </section>
 
         
@@ -1461,6 +2799,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -1509,6 +2850,9 @@
 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -1651,6 +2995,9 @@
                 
                 
             </ul>
+
+            
+            
         </section>
 
         
@@ -1674,7 +3021,7 @@
                 const query = search.value.trim().toLowerCase();
 
                 let visibleCompanies = 0;
-                let visibleDocuments = 0;
+                let visibleResults = 0;
 
                 sections.forEach(section => {
                     const heading = section.querySelector('h2');
@@ -1693,9 +3040,22 @@
 
                         if (matches) {
                             hasMatches = true;
-                            visibleDocuments++;
+                            visibleResults++;
                         }
                     });
+
+                    section.querySelectorAll('.member-group').forEach(group => {
+                        const hasVisibleMembers = [...group.querySelectorAll('li')]
+                            .some(item => !item.hidden);
+                        group.hidden = !hasVisibleMembers;
+                    });
+
+                    const memberDirectory = section.querySelector('.member-directory');
+                    if (memberDirectory) {
+                        const hasVisibleMembers = [...memberDirectory.querySelectorAll('.member-group')]
+                            .some(group => !group.hidden);
+                        memberDirectory.hidden = !hasVisibleMembers;
+                    }
 
                     section.hidden = !hasMatches;
 
@@ -1708,11 +3068,10 @@
                     visibleCompanies === 0 ? 'block' : 'none';
 
                 count.textContent =
-                    `${visibleCompanies} companies · ${visibleDocuments} documents`;
+                    `${visibleCompanies} organizations · ${visibleResults} results`;
             }
 
             search.addEventListener('input', filterDocuments);
-
             filterDocuments();
         })();
     </script>

@@ -118,7 +118,7 @@
 
         #companies {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: minmax(0, 1fr);
             gap: 1rem;
         }
 
@@ -220,6 +220,67 @@
             line-height: 1.5;
         }
 
+        /* Consortium member directory */
+
+        .member-directory {
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .member-directory h3 {
+            margin: 0 0 0.75rem;
+            color: var(--muted-foreground);
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .member-group {
+            margin-top: 1rem;
+        }
+
+        .member-letter {
+            margin: 0 0 0.35rem;
+            color: var(--muted-foreground);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .member-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+        }
+
+        .member-list li {
+            min-height: 32px;
+            align-items: flex-start;
+        }
+
+        .member-list li::before {
+            margin-top: 0.65rem;
+        }
+
+        .member-list .member-name {
+            min-width: 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .member-group[hidden] {
+            display: none;
+        }
+
+        @media (max-width: 700px) {
+            .member-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
         /* Empty search state */
 
         #empty {
@@ -242,10 +303,6 @@
             h1 {
                 font-size: 1.875rem;
                 margin-bottom: 2rem;
-            }
-
-            #companies {
-                grid-template-columns: 1fr;
             }
 
             section {
@@ -326,6 +383,24 @@
                 {{ end }}
                 {{ end }}
             </ul>
+
+            {{ $membersFile := printf `documents/%s/members.yaml` $company }}
+            {{ if os.FileExists $membersFile }}
+            {{ $memberGroups := transform.Unmarshal (dict `format` `yaml`) (os.ReadFile $membersFile) }}
+            <div class="member-directory">
+                <h3>Consortium members</h3>
+                {{ range $letter, $names := $memberGroups }}
+                <div class="member-group">
+                    <div class="member-letter">{{ $letter }}</div>
+                    <ul class="member-list">
+                        {{ range $names }}
+                        <li><span class="member-name">{{ . }}</span></li>
+                        {{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+            </div>
+            {{ end }}
         </section>
 
         {{ end }}
@@ -349,7 +424,7 @@
                 const query = search.value.trim().toLowerCase();
 
                 let visibleCompanies = 0;
-                let visibleDocuments = 0;
+                let visibleResults = 0;
 
                 sections.forEach(section => {
                     const heading = section.querySelector('h2');
@@ -368,9 +443,22 @@
 
                         if (matches) {
                             hasMatches = true;
-                            visibleDocuments++;
+                            visibleResults++;
                         }
                     });
+
+                    section.querySelectorAll('.member-group').forEach(group => {
+                        const hasVisibleMembers = [...group.querySelectorAll('li')]
+                            .some(item => !item.hidden);
+                        group.hidden = !hasVisibleMembers;
+                    });
+
+                    const memberDirectory = section.querySelector('.member-directory');
+                    if (memberDirectory) {
+                        const hasVisibleMembers = [...memberDirectory.querySelectorAll('.member-group')]
+                            .some(group => !group.hidden);
+                        memberDirectory.hidden = !hasVisibleMembers;
+                    }
 
                     section.hidden = !hasMatches;
 
@@ -383,11 +471,10 @@
                     visibleCompanies === 0 ? 'block' : 'none';
 
                 count.textContent =
-                    `${visibleCompanies} companies · ${visibleDocuments} documents`;
+                    `${visibleCompanies} organizations · ${visibleResults} results`;
             }
 
             search.addEventListener('input', filterDocuments);
-
             filterDocuments();
         })();
     </script>
