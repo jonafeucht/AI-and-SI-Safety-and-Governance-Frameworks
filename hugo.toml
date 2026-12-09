@@ -1,0 +1,15 @@
+baseURL = "https://jonafeucht.github.io/AI-and-SI-Safety-and-Governance-Frameworks/"
+title = "AI & SI Safety, Security, Risk Management and Governance Frameworks"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT", "404"]
+
+[[module.mounts]]
+source = "documents"
+target = "static/documents"
+
+[[module.mounts]]
+source = "layouts"
+target = "layouts"
+
+[[module.mounts]]
+source = "static/images"
+target = "static/images"
