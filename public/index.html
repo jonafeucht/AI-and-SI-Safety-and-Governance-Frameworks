@@ -4,8 +4,8 @@
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="dark">
-    <meta name="theme-color" content="#09090b">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f6f8fc">
 
     <title>AI &amp; SI Safety, Security, Risk Management and Governance Frameworks</title>
 
@@ -16,18 +16,19 @@
 
     <style>
         :root {
-            color-scheme: dark;
+            color-scheme: light;
 
-            --background: #09090b;
-            --foreground: #fafafa;
-            --muted: #a1a1aa;
-            --muted-foreground: #71717a;
-            --border: #27272a;
-            --input: #27272a;
-            --ring: #52525b;
-            --card: #09090b;
-            --card-hover: #0e0e11;
-            --radius: 0.75rem;
+            --background: #f6f8fc;
+            --foreground: #172033;
+            --muted: #475569;
+            --muted-foreground: #718096;
+            --border: #e2e8f0;
+            --input: #d7dfeb;
+            --ring: #5b7cfa;
+            --card: #ffffff;
+            --card-hover: #fbfcff;
+            --accent: #3156d3;
+            --radius: 1rem;
 
             --font-sans: "Geist", sans-serif;
         }
@@ -41,12 +42,13 @@
         html {
             min-height: 100%;
             background: var(--background);
+            background-image: radial-gradient(ellipse at 50% -18rem, #dce7ff 0, transparent 38rem);
         }
 
         body {
-            max-width: 1100px;
+            max-width: 1160px;
             margin: 0 auto;
-            padding: 4rem 2rem;
+            padding: 4.5rem 2rem;
             background: var(--background);
             color: var(--foreground);
             font-family: var(--font-sans);
@@ -59,11 +61,13 @@
         }
 
         h1 {
-            font-size: 2.25rem;
-            font-weight: 650;
+            max-width: 850px;
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 700;
             letter-spacing: -0.05em;
             line-height: 1.2;
-            margin: 0 0 2.5rem;
+            margin: 0 0 2rem;
+            text-wrap: balance;
         }
 
         h2 {
@@ -86,11 +90,12 @@
             font-size: 1rem;
             font-weight: 400;
             color: var(--foreground);
-            background: var(--background);
+            background: rgb(255 255 255 / 88%);
             border: 1px solid var(--input);
             border-radius: var(--radius);
             outline: none;
-            transition: border-color 150ms, box-shadow 150ms;
+            box-shadow: 0 5px 18px rgb(23 32 51 / 4%);
+            transition: border-color 150ms, box-shadow 150ms, background 150ms;
         }
 
         #q::placeholder {
@@ -103,7 +108,7 @@
 
         #q:focus {
             border-color: var(--ring);
-            box-shadow: 0 0 0 3px rgb(161 161 170 / 12%);
+            box-shadow: 0 0 0 4px rgb(49 86 211 / 12%);
         }
 
         #count {
@@ -118,8 +123,8 @@
 
         #companies {
             display: grid;
-            grid-template-columns: minmax(0, 1fr);
-            gap: 1rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.125rem;
         }
 
         section {
@@ -128,12 +133,15 @@
             background: var(--card);
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            transition: border-color 150ms, background 150ms;
+            box-shadow: 0 8px 24px rgb(23 32 51 / 4%);
+            transition: border-color 180ms, background 180ms, box-shadow 180ms, transform 180ms;
         }
 
         section:hover {
             background: var(--card-hover);
-            border-color: #3f3f46;
+            border-color: #c8d5f3;
+            box-shadow: 0 14px 32px rgb(23 32 51 / 8%);
+            transform: translateY(-2px);
         }
 
         section[hidden] {
@@ -199,7 +207,7 @@
         }
 
         a:hover {
-            color: var(--foreground);
+            color: var(--accent);
         }
 
         a:focus-visible {
@@ -212,7 +220,7 @@
             flex-shrink: 0;
             padding: 2px 7px;
             color: var(--muted-foreground);
-            background: #18181b;
+            background: #f1f5ff;
             border: 1px solid var(--border);
             border-radius: 5px;
             font-family: var(--font-sans);
@@ -237,8 +245,8 @@
 
         .category-grid {
             display: grid;
-            grid-template-columns: minmax(0, 1fr);
-            gap: 1rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.125rem;
         }
 
          
@@ -297,6 +305,11 @@
         }
 
         @media (max-width: 700px) {
+            #companies,
+            .category-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
             .member-list {
                 grid-template-columns: 1fr;
             }
@@ -380,6 +393,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/AMD.svg" type="image/svg+xml">
                     <source srcset="/images/AMD.webp" type="image/webp">
                     <source srcset="/images/AMD.png" type="image/png">
                     <img src="/images/AMD.jpg" alt="AMD logo"
@@ -436,6 +450,10 @@
         
         
         
+        
+        
+        
+        
 
         
 
@@ -447,6 +465,120 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="#ZgotmplZ" type="image/svg+xml">
+                    <source srcset="#ZgotmplZ" type="image/webp">
+                    <source srcset="#ZgotmplZ" type="image/png">
+                    <img src="/images/Adversarial%20Distillation.jpg" alt="Adversarial Distillation logo"
+                        class="company-logo" onerror="this.style.display='none'">
+                </picture>
+                Adversarial Distillation
+            </h2>
+
+            <ul>
+                
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Adversarial%20Distillation/Distilling-Adversarial-Robustness-Using-Heterogene_2025_Procedia-Computer-Sc.pdf">Distilling-Adversarial-Robustness-Using-Heterogene_2025_Procedia-Computer-Sc</a></li>
+                
+                
+                
+                
+                
+                
+                
+                <li><a href="/documents/Adversarial%20Distillation/Dynamic%20Guidance%20Adversarial%20Distillation%20with%20Enhanced%20Teacher%20Knowledge.pdf">Dynamic Guidance Adversarial Distillation with Enhanced Teacher Knowledge</a></li>
+                
+                
+                
+                
+
+                
+                
+                
+                <li>
+                    <a href="https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf" target="_blank" rel="noopener noreferrer">Two Loops How China’s Open AI Strategy Reinforces Its Industrial Dominance</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf" target="_blank" rel="noopener noreferrer">Adversarial Distillation of American AI Models</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://x.com/mkratsios47/status/2079933645888880708" target="_blank" rel="noopener noreferrer">We have information that Moonshot AI distilled Anthropic’s Fable for the development of its K3 model.</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.iiss.org/online-analysis/cyber-power-matrix/2026/05/ai-distillation-attacks-in-the-uschina-contest/" target="_blank" rel="noopener noreferrer">AI distillation attacks in the US–China contest</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.csis.org/analysis/chinas-open-weight-challenge-us-ai-leadership" target="_blank" rel="noopener noreferrer">China’s Open-Weight Challenge to U.S. AI Leadership</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use" target="_blank" rel="noopener noreferrer">GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-102e2026.ipd.pdf" target="_blank" rel="noopener noreferrer">Adversarial Machine Learning</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign" target="_blank" rel="noopener noreferrer">Disrupting a coordinated model-distillation campaign</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://openai.com/index/combatting-adversarial-distillation" target="_blank" rel="noopener noreferrer">Combatting adversarial distillation</a>
+                    <small>external</small>
+                </li>
+                
+                
+            </ul>
+
+            
+            
+        </section>
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+
+        
+
+        
+        
+        
+        
+
+        <section class="organization-card">
+            <h2 class="company-heading">
+                <picture>
+                <source srcset="/images/Amazon.svg" type="image/svg+xml">
                     <source srcset="/images/Amazon.webp" type="image/webp">
                     <source srcset="/images/Amazon.png" type="image/png">
                     <img src="/images/Amazon.jpg" alt="Amazon logo"
@@ -530,6 +662,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Anthropic.svg" type="image/svg+xml">
                     <source srcset="/images/Anthropic.webp" type="image/webp">
                     <source srcset="/images/Anthropic.png" type="image/png">
                     <img src="/images/Anthropic.jpg" alt="Anthropic logo"
@@ -639,6 +772,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Apple.svg" type="image/svg+xml">
                     <source srcset="/images/Apple.webp" type="image/webp">
                     <source srcset="/images/Apple.png" type="image/png">
                     <img src="/images/Apple.jpg" alt="Apple logo"
@@ -751,6 +885,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="#ZgotmplZ" type="image/svg+xml">
                     <source srcset="#ZgotmplZ" type="image/webp">
                     <source srcset="#ZgotmplZ" type="image/png">
                     <img src="/images/David%20Sacks.jpg" alt="David Sacks logo"
@@ -903,6 +1038,11 @@
                 </li>
                 
                 <li>
+                    <a href="https://www.youtube.com/watch?v=EJ7CEKCHsBM" target="_blank" rel="noopener noreferrer">CNBC&#39;s full interview with White House AI &amp; crypto czar David Sacks (Jan 21, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
                     <a href="https://www.youtube.com/watch?v=h6ZO4tMw8QI" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks on AI existential-risk concerns and regulation (June 2, 2025)</a>
                     <small>external</small>
                 </li>
@@ -1033,6 +1173,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="#ZgotmplZ" type="image/svg+xml">
                     <source srcset="#ZgotmplZ" type="image/webp">
                     <source srcset="#ZgotmplZ" type="image/png">
                     <img src="/images/Frontier%20Model%20Forum.jpg" alt="Frontier Model Forum logo"
@@ -1327,6 +1468,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Google.svg" type="image/svg+xml">
                     <source srcset="/images/Google.webp" type="image/webp">
                     <source srcset="/images/Google.png" type="image/png">
                     <img src="/images/Google.jpg" alt="Google logo"
@@ -1447,6 +1589,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/ISO.svg" type="image/svg+xml">
                     <source srcset="/images/ISO.webp" type="image/webp">
                     <source srcset="/images/ISO.png" type="image/png">
                     <img src="/images/ISO.jpg" alt="ISO logo"
@@ -1532,6 +1675,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Meta.svg" type="image/svg+xml">
                     <source srcset="/images/Meta.webp" type="image/webp">
                     <source srcset="/images/Meta.png" type="image/png">
                     <img src="/images/Meta.jpg" alt="Meta logo"
@@ -1621,6 +1765,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Microsoft.svg" type="image/svg+xml">
                     <source srcset="/images/Microsoft.webp" type="image/webp">
                     <source srcset="/images/Microsoft.png" type="image/png">
                     <img src="/images/Microsoft.jpg" alt="Microsoft logo"
@@ -1728,6 +1873,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/NIST.svg" type="image/svg+xml">
                     <source srcset="/images/NIST.webp" type="image/webp">
                     <source srcset="/images/NIST.png" type="image/png">
                     <img src="/images/NIST.jpg" alt="NIST logo"
@@ -1856,6 +2002,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="#ZgotmplZ" type="image/svg+xml">
                     <source srcset="#ZgotmplZ" type="image/webp">
                     <source srcset="#ZgotmplZ" type="image/png">
                     <img src="/images/NIST%20AI%20Safety%20Institute%20Consortium.jpg" alt="NIST AI Safety Institute Consortium logo"
@@ -2486,6 +2633,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/NVIDIA.svg" type="image/svg+xml">
                     <source srcset="/images/NVIDIA.webp" type="image/webp">
                     <source srcset="/images/NVIDIA.png" type="image/png">
                     <img src="/images/NVIDIA.jpg" alt="NVIDIA logo"
@@ -2583,6 +2731,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/OpenAI.svg" type="image/svg+xml">
                     <source srcset="/images/OpenAI.webp" type="image/webp">
                     <source srcset="/images/OpenAI.png" type="image/png">
                     <img src="/images/OpenAI.jpg" alt="OpenAI logo"
@@ -2663,6 +2812,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/SpaceXSI.svg" type="image/svg+xml">
                     <source srcset="/images/SpaceXSI.webp" type="image/webp">
                     <source srcset="/images/SpaceXSI.png" type="image/png">
                     <img src="/images/SpaceXSI.jpg" alt="SpaceXSI logo"
@@ -2784,6 +2934,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="/images/Statements.svg" type="image/svg+xml">
                     <source srcset="/images/Statements.webp" type="image/webp">
                     <source srcset="/images/Statements.png" type="image/png">
                     <img src="/images/Statements.jpg" alt="Statements logo"
@@ -2799,6 +2950,11 @@
 
                 
                 
+                
+                <li>
+                    <a href="https://cryptography-letter.ai/" target="_blank" rel="noopener noreferrer">A Statement from Cryptography Researchers</a>
+                    <small>external</small>
+                </li>
                 
                 <li>
                     <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a>
@@ -2822,6 +2978,56 @@
                 
                 <li>
                     <a href="https://www.govinfo.gov/content/pkg/DCPD-202300981/html/DCPD-202300981.htm" target="_blank" rel="noopener noreferrer">Joint Statement by Group of Seven (G–7) Nations Leaders on the Hiroshima AI Process</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/ostp/kyoto-vision-for-agolden-age-of-science/" target="_blank" rel="noopener noreferrer">Kyoto Vision for a Golden Age of Science</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/releases/2026/10/us-leads-international-coalition-to-endorse-kyoto-vision-for-a-golden-age-of-science/" target="_blank" rel="noopener noreferrer">United States Leads International Coalition to Endorse Kyoto Vision for a Golden Age of Science</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.government.nl/documents/2026/11/10/paris-declaration-on-ai-safety-and-security" target="_blank" rel="noopener noreferrer">Paris Declaration on AI Safety and Security</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models" target="_blank" rel="noopener noreferrer">A Call for Control of Frontier AI Models</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://transcripts.un.org/en/sc/10228" target="_blank" rel="noopener noreferrer">Artificial Intelligence and International Security — UN Security Council, 10228th meeting</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.ila-hq.org/en/documents/ila-ai-technology-law-committee-statement-on-ai-governance-existential-risk" target="_blank" rel="noopener noreferrer">Statement on AI Governance and Existential Risk</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice" target="_blank" rel="noopener noreferrer">UK AI Security Institute: Best Practice for Frontier AI Development</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">People Must Remain in Control of the Future</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/" target="_blank" rel="noopener noreferrer">Strengthening American Cybersecurity in the Era of Super Intelligence (NSPM-19)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/releases/2026/09/g20-innovation-ministerial-concludes-with-consensus-statement/" target="_blank" rel="noopener noreferrer">G20 Innovation Ministerial Concludes with Consensus Statement</a>
                     <small>external</small>
                 </li>
                 
@@ -2852,6 +3058,11 @@
                 
                 <li>
                     <a href="https://www.whitehouse.gov/releases/2026/05/technology-prosperity-deal-between-the-united-states-and-sweden/" target="_blank" rel="noopener noreferrer">Memorandum of Understanding Between The Government of the United States of America and the Government of Sweden Regarding the Technology Prosperity Deal</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/" target="_blank" rel="noopener noreferrer">Memorandum of Understanding Between the Government of the United States of America and the Government of the Argentine Republic Regarding the Technology Prosperity Deal</a>
                     <small>external</small>
                 </li>
                 

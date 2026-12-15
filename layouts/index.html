@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="dark">
-    <meta name="theme-color" content="#09090b">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f6f8fc">
 
     <title>{{ site.Title }}</title>
 
@@ -16,18 +16,19 @@
 
     <style>
         :root {
-            color-scheme: dark;
+            color-scheme: light;
 
-            --background: #09090b;
-            --foreground: #fafafa;
-            --muted: #a1a1aa;
-            --muted-foreground: #71717a;
-            --border: #27272a;
-            --input: #27272a;
-            --ring: #52525b;
-            --card: #09090b;
-            --card-hover: #0e0e11;
-            --radius: 0.75rem;
+            --background: #f6f8fc;
+            --foreground: #172033;
+            --muted: #475569;
+            --muted-foreground: #718096;
+            --border: #e2e8f0;
+            --input: #d7dfeb;
+            --ring: #5b7cfa;
+            --card: #ffffff;
+            --card-hover: #fbfcff;
+            --accent: #3156d3;
+            --radius: 1rem;
 
             --font-sans: "Geist", sans-serif;
         }
@@ -41,12 +42,13 @@
         html {
             min-height: 100%;
             background: var(--background);
+            background-image: radial-gradient(ellipse at 50% -18rem, #dce7ff 0, transparent 38rem);
         }
 
         body {
-            max-width: 1100px;
+            max-width: 1160px;
             margin: 0 auto;
-            padding: 4rem 2rem;
+            padding: 4.5rem 2rem;
             background: var(--background);
             color: var(--foreground);
             font-family: var(--font-sans);
@@ -59,11 +61,13 @@
         }
 
         h1 {
-            font-size: 2.25rem;
-            font-weight: 650;
+            max-width: 850px;
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 700;
             letter-spacing: -0.05em;
             line-height: 1.2;
-            margin: 0 0 2.5rem;
+            margin: 0 0 2rem;
+            text-wrap: balance;
         }
 
         h2 {
@@ -86,11 +90,12 @@
             font-size: 1rem;
             font-weight: 400;
             color: var(--foreground);
-            background: var(--background);
+            background: rgb(255 255 255 / 88%);
             border: 1px solid var(--input);
             border-radius: var(--radius);
             outline: none;
-            transition: border-color 150ms, box-shadow 150ms;
+            box-shadow: 0 5px 18px rgb(23 32 51 / 4%);
+            transition: border-color 150ms, box-shadow 150ms, background 150ms;
         }
 
         #q::placeholder {
@@ -103,7 +108,7 @@
 
         #q:focus {
             border-color: var(--ring);
-            box-shadow: 0 0 0 3px rgb(161 161 170 / 12%);
+            box-shadow: 0 0 0 4px rgb(49 86 211 / 12%);
         }
 
         #count {
@@ -118,8 +123,8 @@
 
         #companies {
             display: grid;
-            grid-template-columns: minmax(0, 1fr);
-            gap: 1rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.125rem;
         }
 
         section {
@@ -128,12 +133,15 @@
             background: var(--card);
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            transition: border-color 150ms, background 150ms;
+            box-shadow: 0 8px 24px rgb(23 32 51 / 4%);
+            transition: border-color 180ms, background 180ms, box-shadow 180ms, transform 180ms;
         }
 
         section:hover {
             background: var(--card-hover);
-            border-color: #3f3f46;
+            border-color: #c8d5f3;
+            box-shadow: 0 14px 32px rgb(23 32 51 / 8%);
+            transform: translateY(-2px);
         }
 
         section[hidden] {
@@ -199,7 +207,7 @@
         }
 
         a:hover {
-            color: var(--foreground);
+            color: var(--accent);
         }
 
         a:focus-visible {
@@ -212,7 +220,7 @@
             flex-shrink: 0;
             padding: 2px 7px;
             color: var(--muted-foreground);
-            background: #18181b;
+            background: #f1f5ff;
             border: 1px solid var(--border);
             border-radius: 5px;
             font-family: var(--font-sans);
@@ -237,8 +245,8 @@
 
         .category-grid {
             display: grid;
-            grid-template-columns: minmax(0, 1fr);
-            gap: 1rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.125rem;
         }
 
         /* Consortium member directory */
@@ -297,6 +305,11 @@
         }
 
         @media (max-width: 700px) {
+            #companies,
+            .category-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
             .member-list {
                 grid-template-columns: 1fr;
             }
@@ -382,6 +395,7 @@
                 <section class="organization-card">
                     <h2 class="company-heading">
                         <picture>
+                            <source srcset="{{ printf `images/%s.svg` $company | relURL }}" type="image/svg+xml">
                             <source srcset="{{ printf `images/%s.webp` $company | relURL }}" type="image/webp">
                             <source srcset="{{ printf `images/%s.png` $company | relURL }}" type="image/png">
                             <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
@@ -445,6 +459,7 @@
         <section class="organization-card">
             <h2 class="company-heading">
                 <picture>
+                <source srcset="{{ printf `images/%s.svg` $company | relURL }}" type="image/svg+xml">
                     <source srcset="{{ printf `images/%s.webp` $company | relURL }}" type="image/webp">
                     <source srcset="{{ printf `images/%s.png` $company | relURL }}" type="image/png">
                     <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
