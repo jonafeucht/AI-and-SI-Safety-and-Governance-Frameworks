@@ -151,17 +151,44 @@
         .company-heading {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             margin-bottom: 1.125rem;
+            padding-bottom: 1.125rem;
+            border-bottom: 1px solid #edf1f7;
         }
 
         .company-logo {
             display: block;
-            width: 42px;
-            height: 42px;
+            width: 48px;
+            height: 48px;
+            padding: 7px;
             object-fit: contain;
-            border-radius: 9px;
+            border: 1px solid #e8edf5;
+            border-radius: 13px;
+            background: linear-gradient(145deg, #ffffff, #f3f6fb);
             flex-shrink: 0;
+        }
+
+        .company-name {
+            min-width: 0;
+            flex: 1;
+            color: var(--foreground);
+            font-size: 1.05rem;
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+
+        .resource-count {
+            flex-shrink: 0;
+            padding: 4px 8px;
+            color: #52617a;
+            background: #f3f6fb;
+            border: 1px solid #e8edf5;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 550;
+            line-height: 1.2;
+            white-space: nowrap;
         }
 
          
@@ -176,9 +203,15 @@
             display: flex;
             align-items: center;
             min-width: 0;
-            min-height: 40px;
-            gap: 10px;
-            padding: 4px 0;
+            min-height: 42px;
+            gap: 9px;
+            padding: 6px 9px;
+            border-radius: 9px;
+            transition: background 150ms;
+        }
+
+        li:hover {
+            background: #f5f7fc;
         }
 
         li::before {
@@ -187,7 +220,7 @@
             height: 5px;
             flex-shrink: 0;
             border-radius: 50%;
-            background: var(--muted-foreground);
+            background: #8ca2d8;
         }
 
         li[hidden] {
@@ -228,6 +261,124 @@
             line-height: 1.5;
         }
 
+        .resource-more {
+            margin: 0.65rem 0 0 23px;
+            padding: 7px 11px;
+            color: var(--accent);
+            background: #f3f6ff;
+            border: 1px solid #e1e8fb;
+            border-radius: 8px;
+            font: 550 0.82rem/1.35 var(--font-sans);
+            cursor: pointer;
+            transition: background 150ms, border-color 150ms;
+        }
+
+        .resource-more:hover {
+            background: #eaf0ff;
+            border-color: #cbd8fa;
+        }
+
+        .resource-more[hidden] {
+            display: none;
+        }
+
+        .resource-dialog {
+            width: min(680px, calc(100vw - 2rem));
+            max-height: min(82dvh, 760px);
+            padding: 0;
+            overflow: hidden;
+            color: var(--foreground);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 1.125rem;
+            box-shadow: 0 24px 80px rgb(23 32 51 / 22%);
+        }
+
+        .resource-dialog::backdrop {
+            background: rgb(17 24 39 / 38%);
+            backdrop-filter: blur(3px);
+        }
+
+        .resource-dialog-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1.25rem 1.5rem 1rem;
+            background: linear-gradient(135deg, #f8faff, #ffffff 75%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .resource-dialog-heading {
+            margin: 0;
+            color: var(--foreground);
+            font-size: 1.15rem;
+            font-weight: 650;
+            letter-spacing: -0.025em;
+            line-height: 1.35;
+        }
+
+        .resource-dialog-caption {
+            margin: 0.25rem 0 0;
+            color: var(--muted-foreground);
+            font-size: 0.85rem;
+            line-height: 1.45;
+        }
+
+        .resource-dialog-close {
+            flex: 0 0 auto;
+            padding: 6px 10px;
+            color: var(--muted);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font: 500 0.8rem/1.35 var(--font-sans);
+            cursor: pointer;
+        }
+
+        .resource-dialog-close:hover {
+            color: var(--foreground);
+            background: #f3f6fb;
+        }
+
+        .dialog-resource-list {
+            max-height: calc(min(82dvh, 760px) - 100px);
+            padding: 0.75rem 1.25rem 1.25rem;
+            overflow: auto;
+        }
+
+        .dialog-resource-list li {
+            padding-top: 9px;
+            padding-bottom: 9px;
+            border-bottom: 1px solid #eef2f8;
+        }
+
+        .dialog-resource-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .dialog-member-content {
+            max-height: calc(min(82dvh, 760px) - 100px);
+            padding: 0.75rem 1.25rem 1.25rem;
+            overflow: auto;
+        }
+
+        .dialog-member-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+        }
+
+        .dialog-member-list li {
+            border-bottom: 1px solid #eef2f8;
+        }
+
+        @media (max-width: 520px) {
+            .dialog-member-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
          
 
         .category-block {
@@ -236,11 +387,25 @@
         }
 
         .category-heading {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             margin: 0 0 1rem;
+            padding: 0 0 0.75rem;
             color: var(--foreground);
-            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.2rem;
             font-weight: 600;
             letter-spacing: -0.025em;
+        }
+
+        .category-heading::before {
+            content: "";
+            width: 4px;
+            height: 1.1em;
+            flex: 0 0 auto;
+            border-radius: 4px;
+            background: var(--accent);
         }
 
         .category-grid {
@@ -390,7 +555,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="AMD">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/AMD.svg" type="image/svg+xml">
@@ -399,10 +564,11 @@
                     <img src="/images/AMD.jpg" alt="AMD logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                AMD
+                <span class="company-name">AMD</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -462,7 +628,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Adversarial Distillation">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="#ZgotmplZ" type="image/svg+xml">
@@ -471,10 +637,11 @@
                     <img src="/images/Adversarial%20Distillation.jpg" alt="Adversarial Distillation logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Adversarial Distillation
+                <span class="company-name">Adversarial Distillation</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -575,7 +742,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Amazon">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Amazon.svg" type="image/svg+xml">
@@ -584,10 +751,11 @@
                     <img src="/images/Amazon.jpg" alt="Amazon logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Amazon
+                <span class="company-name">Amazon</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -659,7 +827,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Anthropic">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Anthropic.svg" type="image/svg+xml">
@@ -668,10 +836,11 @@
                     <img src="/images/Anthropic.jpg" alt="Anthropic logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Anthropic
+                <span class="company-name">Anthropic</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -769,7 +938,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Apple">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Apple.svg" type="image/svg+xml">
@@ -778,10 +947,11 @@
                     <img src="/images/Apple.jpg" alt="Apple logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Apple
+                <span class="company-name">Apple</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -882,7 +1052,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="David Sacks">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="#ZgotmplZ" type="image/svg+xml">
@@ -891,10 +1061,11 @@
                     <img src="/images/David%20Sacks.jpg" alt="David Sacks logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                David Sacks
+                <span class="company-name">David Sacks</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1083,12 +1254,32 @@
                 </li>
                 
                 <li>
+                    <a href="https://www.youtube.com/watch?v=EpqCeH_YcIc" target="_blank" rel="noopener noreferrer">All-In Podcast — David Sacks predicts a regulatory-capture effort to ban open-source AI (August 24, 2026; video)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
                     <a href="https://opensourceaisummit.org/" target="_blank" rel="noopener noreferrer">Open Source AI Summit — official event page and David Sacks session (September 10–11, 2026)</a>
                     <small>external</small>
                 </li>
                 
                 <li>
+                    <a href="https://www.youtube.com/watch?v=1iPvM0YCg_E" target="_blank" rel="noopener noreferrer">Open Source AI Summit — David Sacks on protecting open-source AI, open models and regulation (September 11, 2026; video)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
                     <a href="https://presidiobitcoin.substack.com/p/david-sacks-on-protecting-open-source" target="_blank" rel="noopener noreferrer">Presidio Bitcoin — transcript: David Sacks on protecting open-source AI (September 18, 2026)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.youtube.com/watch?v=6wnC6cTiHW0" target="_blank" rel="noopener noreferrer">All-In Podcast — open-source models, freedom and concentration of power (December 12, 2026; full episode video)</a>
+                    <small>external</small>
+                </li>
+                
+                <li>
+                    <a href="https://www.realclearpolitics.com/technology/video/david-sacks-open-source-ai-is-the-antidote-to-ai-becoming-a-tool-for-surveillance-and-censorship-2026-12-12" target="_blank" rel="noopener noreferrer">RealClearPolitics — David Sacks: open-source AI as an antidote to surveillance and censorship (December 12, 2026; video and transcript)</a>
                     <small>external</small>
                 </li>
                 
@@ -1170,7 +1361,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Frontier Model Forum">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="#ZgotmplZ" type="image/svg+xml">
@@ -1179,10 +1370,11 @@
                     <img src="/images/Frontier%20Model%20Forum.jpg" alt="Frontier Model Forum logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Frontier Model Forum
+                <span class="company-name">Frontier Model Forum</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1465,7 +1657,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Google">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Google.svg" type="image/svg+xml">
@@ -1474,10 +1666,11 @@
                     <img src="/images/Google.jpg" alt="Google logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Google
+                <span class="company-name">Google</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1586,7 +1779,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="ISO">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/ISO.svg" type="image/svg+xml">
@@ -1595,10 +1788,11 @@
                     <img src="/images/ISO.jpg" alt="ISO logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                ISO
+                <span class="company-name">ISO</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1672,7 +1866,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Meta">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Meta.svg" type="image/svg+xml">
@@ -1681,10 +1875,11 @@
                     <img src="/images/Meta.jpg" alt="Meta logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Meta
+                <span class="company-name">Meta</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1762,7 +1957,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Microsoft">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Microsoft.svg" type="image/svg+xml">
@@ -1771,10 +1966,11 @@
                     <img src="/images/Microsoft.jpg" alt="Microsoft logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Microsoft
+                <span class="company-name">Microsoft</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1870,7 +2066,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="NIST">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/NIST.svg" type="image/svg+xml">
@@ -1879,10 +2075,11 @@
                     <img src="/images/NIST.jpg" alt="NIST logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                NIST
+                <span class="company-name">NIST</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -1999,7 +2196,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="NIST AI Safety Institute Consortium">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="#ZgotmplZ" type="image/svg+xml">
@@ -2008,10 +2205,11 @@
                     <img src="/images/NIST%20AI%20Safety%20Institute%20Consortium.jpg" alt="NIST AI Safety Institute Consortium logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                NIST AI Safety Institute Consortium
+                <span class="company-name">NIST AI Safety Institute Consortium</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -2630,7 +2828,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="NVIDIA">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/NVIDIA.svg" type="image/svg+xml">
@@ -2639,10 +2837,11 @@
                     <img src="/images/NVIDIA.jpg" alt="NVIDIA logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                NVIDIA
+                <span class="company-name">NVIDIA</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -2728,7 +2927,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="OpenAI">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/OpenAI.svg" type="image/svg+xml">
@@ -2737,10 +2936,11 @@
                     <img src="/images/OpenAI.jpg" alt="OpenAI logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                OpenAI
+                <span class="company-name">OpenAI</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -2809,7 +3009,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="SpaceXSI">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/SpaceXSI.svg" type="image/svg+xml">
@@ -2818,10 +3018,11 @@
                     <img src="/images/SpaceXSI.jpg" alt="SpaceXSI logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                SpaceXSI
+                <span class="company-name">SpaceXSI</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -2931,7 +3132,7 @@
         
         
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="Statements">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="/images/Statements.svg" type="image/svg+xml">
@@ -2940,10 +3141,11 @@
                     <img src="/images/Statements.jpg" alt="Statements logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                Statements
+                <span class="company-name">Statements</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 
                 
                 
@@ -3002,7 +3204,7 @@
                 </li>
                 
                 <li>
-                    <a href="https://transcripts.un.org/en/sc/10228" target="_blank" rel="noopener noreferrer">Artificial Intelligence and International Security — UN Security Council, 10228th meeting</a>
+                    <a href="https://digitallibrary.un.org/record/4130324/files/S_PV.10228-EN.pdf" target="_blank" rel="noopener noreferrer">Artificial Intelligence and International Security — UN Security Council, 10228th meeting (official record)</a>
                     <small>external</small>
                 </li>
                 
@@ -3017,7 +3219,7 @@
                 </li>
                 
                 <li>
-                    <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">People Must Remain in Control of the Future</a>
+                    <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">People must remain in control of the future</a>
                     <small>external</small>
                 </li>
                 
@@ -3110,6 +3312,133 @@
             const sections = [...companies.querySelectorAll('section.organization-card')];
             const empty = document.getElementById('empty');
             const count = document.getElementById('count');
+            const inlineLimit = 10;
+
+            sections.forEach((section, index) => {
+                const list = section.querySelector(':scope > .resource-list');
+                if (!list) return;
+
+                const items = [...list.querySelectorAll(':scope > li')];
+                if (items.length <= inlineLimit) return;
+
+                const company = section.dataset.company || 'Organization';
+                const dialogId = `resource-dialog-${index}`;
+                const dialog = document.createElement('dialog');
+                dialog.className = 'resource-dialog document-dialog';
+                dialog.id = dialogId;
+                dialog.setAttribute('aria-labelledby', `${dialogId}-heading`);
+
+                const header = document.createElement('div');
+                header.className = 'resource-dialog-header';
+
+                const titleBlock = document.createElement('div');
+                const title = document.createElement('h2');
+                title.className = 'resource-dialog-heading';
+                title.id = `${dialogId}-heading`;
+                title.textContent = company;
+
+                const caption = document.createElement('p');
+                caption.className = 'resource-dialog-caption';
+                caption.textContent = 'Additional documents and links';
+                titleBlock.append(title, caption);
+
+                const close = document.createElement('button');
+                close.className = 'resource-dialog-close';
+                close.type = 'button';
+                close.textContent = 'Close';
+                close.addEventListener('click', () => dialog.close());
+                header.append(titleBlock, close);
+
+                const overflowList = document.createElement('ul');
+                overflowList.className = 'resource-list dialog-resource-list';
+                items.slice(inlineLimit).forEach(item => overflowList.append(item));
+                dialog.append(header, overflowList);
+                section.append(dialog);
+
+                const more = document.createElement('button');
+                more.className = 'resource-more';
+                more.type = 'button';
+                more.setAttribute('aria-haspopup', 'dialog');
+                more.setAttribute('aria-controls', dialogId);
+                more.addEventListener('click', () => dialog.showModal());
+                list.after(more);
+                dialog.addEventListener('click', event => {
+                    if (event.target === dialog) dialog.close();
+                });
+            });
+
+            sections.forEach((section, index) => {
+                const directory = section.querySelector('.member-directory');
+                if (!directory) return;
+
+                const groups = [...directory.querySelectorAll(':scope > .member-group')];
+                const members = groups.flatMap(group => [...group.querySelectorAll(':scope > .member-list > li')]);
+                if (members.length <= inlineLimit) return;
+
+                const company = section.dataset.company || 'Organization';
+                const dialogId = `member-dialog-${index}`;
+                const dialog = document.createElement('dialog');
+                dialog.className = 'resource-dialog member-dialog';
+                dialog.id = dialogId;
+                dialog.setAttribute('aria-labelledby', `${dialogId}-heading`);
+
+                const header = document.createElement('div');
+                header.className = 'resource-dialog-header';
+
+                const titleBlock = document.createElement('div');
+                const title = document.createElement('h2');
+                title.className = 'resource-dialog-heading';
+                title.id = `${dialogId}-heading`;
+                title.textContent = company;
+
+                const caption = document.createElement('p');
+                caption.className = 'resource-dialog-caption';
+                caption.textContent = 'Additional consortium members';
+                titleBlock.append(title, caption);
+
+                const close = document.createElement('button');
+                close.className = 'resource-dialog-close';
+                close.type = 'button';
+                close.textContent = 'Close';
+                close.addEventListener('click', () => dialog.close());
+                header.append(titleBlock, close);
+
+                const content = document.createElement('div');
+                content.className = 'dialog-member-content';
+                const memberLists = new Map();
+                members.slice(inlineLimit).forEach(member => {
+                    const group = member.closest('.member-group');
+                    const letter = group.querySelector('.member-letter').textContent.trim();
+                    let list = memberLists.get(letter);
+
+                    if (!list) {
+                        const overflowGroup = document.createElement('div');
+                        overflowGroup.className = 'member-group';
+                        const heading = document.createElement('div');
+                        heading.className = 'member-letter';
+                        heading.textContent = letter;
+                        list = document.createElement('ul');
+                        list.className = 'member-list dialog-member-list';
+                        overflowGroup.append(heading, list);
+                        content.append(overflowGroup);
+                        memberLists.set(letter, list);
+                    }
+
+                    list.append(member);
+                });
+
+                const more = document.createElement('button');
+                more.className = 'resource-more member-more';
+                more.type = 'button';
+                more.setAttribute('aria-haspopup', 'dialog');
+                more.setAttribute('aria-controls', dialogId);
+                more.addEventListener('click', () => dialog.showModal());
+                directory.append(more, dialog);
+                dialog.append(header, content);
+                dialog.addEventListener('click', event => {
+                    if (event.target === dialog) dialog.close();
+                });
+            });
 
             function filterDocuments() {
                 const query = search.value.trim().toLowerCase();
@@ -3117,8 +3446,7 @@
                 let visibleResults = 0;
 
                 sections.forEach(section => {
-                    const heading = section.querySelector('h2');
-                    const company = heading ? heading.textContent.trim().toLowerCase() : '';
+                    const company = (section.dataset.company || '').toLowerCase();
                     const items = [...section.querySelectorAll('li')];
                     const organizationMatches = !query || company.includes(query);
                     let hasMatches = organizationMatches;
@@ -3135,6 +3463,34 @@
                             visibleResults++;
                         }
                     });
+
+                    const resourceItems = [...section.querySelectorAll('.resource-list > li')];
+                    const visibleResources = resourceItems
+                        .filter(item => !item.hidden).length;
+                    const resourceBadge = section.querySelector('.resource-count');
+                    if (resourceBadge) {
+                        resourceBadge.textContent = `${visibleResources} ${visibleResources === 1 ? 'item' : 'items'}`;
+                    }
+
+                    const dialog = section.querySelector('.document-dialog');
+                    const more = section.querySelector('.resource-more:not(.member-more)');
+                    if (dialog && more) {
+                        const visibleOverflow = [...dialog.querySelectorAll('.resource-list > li')]
+                            .filter(item => !item.hidden).length;
+                        more.textContent = `View more (${visibleOverflow})`;
+                        more.hidden = visibleOverflow === 0;
+                        if (dialog.open && visibleOverflow === 0) dialog.close();
+                    }
+
+                    const memberDialog = section.querySelector('.member-dialog');
+                    const memberMore = section.querySelector('.member-more');
+                    if (memberDialog && memberMore) {
+                        const visibleOverflow = [...memberDialog.querySelectorAll('.dialog-member-list > li')]
+                            .filter(item => !item.hidden).length;
+                        memberMore.textContent = `View more (${visibleOverflow})`;
+                        memberMore.hidden = visibleOverflow === 0;
+                        if (memberDialog.open && visibleOverflow === 0) memberDialog.close();
+                    }
 
                     section.querySelectorAll('.member-group').forEach(group => {
                         const hasVisibleMembers = [...group.querySelectorAll('li')]

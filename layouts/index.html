@@ -151,17 +151,44 @@
         .company-heading {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             margin-bottom: 1.125rem;
+            padding-bottom: 1.125rem;
+            border-bottom: 1px solid #edf1f7;
         }
 
         .company-logo {
             display: block;
-            width: 42px;
-            height: 42px;
+            width: 48px;
+            height: 48px;
+            padding: 7px;
             object-fit: contain;
-            border-radius: 9px;
+            border: 1px solid #e8edf5;
+            border-radius: 13px;
+            background: linear-gradient(145deg, #ffffff, #f3f6fb);
             flex-shrink: 0;
+        }
+
+        .company-name {
+            min-width: 0;
+            flex: 1;
+            color: var(--foreground);
+            font-size: 1.05rem;
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+
+        .resource-count {
+            flex-shrink: 0;
+            padding: 4px 8px;
+            color: #52617a;
+            background: #f3f6fb;
+            border: 1px solid #e8edf5;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 550;
+            line-height: 1.2;
+            white-space: nowrap;
         }
 
         /* Document links */
@@ -176,9 +203,15 @@
             display: flex;
             align-items: center;
             min-width: 0;
-            min-height: 40px;
-            gap: 10px;
-            padding: 4px 0;
+            min-height: 42px;
+            gap: 9px;
+            padding: 6px 9px;
+            border-radius: 9px;
+            transition: background 150ms;
+        }
+
+        li:hover {
+            background: #f5f7fc;
         }
 
         li::before {
@@ -187,7 +220,7 @@
             height: 5px;
             flex-shrink: 0;
             border-radius: 50%;
-            background: var(--muted-foreground);
+            background: #8ca2d8;
         }
 
         li[hidden] {
@@ -228,6 +261,124 @@
             line-height: 1.5;
         }
 
+        .resource-more {
+            margin: 0.65rem 0 0 23px;
+            padding: 7px 11px;
+            color: var(--accent);
+            background: #f3f6ff;
+            border: 1px solid #e1e8fb;
+            border-radius: 8px;
+            font: 550 0.82rem/1.35 var(--font-sans);
+            cursor: pointer;
+            transition: background 150ms, border-color 150ms;
+        }
+
+        .resource-more:hover {
+            background: #eaf0ff;
+            border-color: #cbd8fa;
+        }
+
+        .resource-more[hidden] {
+            display: none;
+        }
+
+        .resource-dialog {
+            width: min(680px, calc(100vw - 2rem));
+            max-height: min(82dvh, 760px);
+            padding: 0;
+            overflow: hidden;
+            color: var(--foreground);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 1.125rem;
+            box-shadow: 0 24px 80px rgb(23 32 51 / 22%);
+        }
+
+        .resource-dialog::backdrop {
+            background: rgb(17 24 39 / 38%);
+            backdrop-filter: blur(3px);
+        }
+
+        .resource-dialog-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1.25rem 1.5rem 1rem;
+            background: linear-gradient(135deg, #f8faff, #ffffff 75%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .resource-dialog-heading {
+            margin: 0;
+            color: var(--foreground);
+            font-size: 1.15rem;
+            font-weight: 650;
+            letter-spacing: -0.025em;
+            line-height: 1.35;
+        }
+
+        .resource-dialog-caption {
+            margin: 0.25rem 0 0;
+            color: var(--muted-foreground);
+            font-size: 0.85rem;
+            line-height: 1.45;
+        }
+
+        .resource-dialog-close {
+            flex: 0 0 auto;
+            padding: 6px 10px;
+            color: var(--muted);
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font: 500 0.8rem/1.35 var(--font-sans);
+            cursor: pointer;
+        }
+
+        .resource-dialog-close:hover {
+            color: var(--foreground);
+            background: #f3f6fb;
+        }
+
+        .dialog-resource-list {
+            max-height: calc(min(82dvh, 760px) - 100px);
+            padding: 0.75rem 1.25rem 1.25rem;
+            overflow: auto;
+        }
+
+        .dialog-resource-list li {
+            padding-top: 9px;
+            padding-bottom: 9px;
+            border-bottom: 1px solid #eef2f8;
+        }
+
+        .dialog-resource-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .dialog-member-content {
+            max-height: calc(min(82dvh, 760px) - 100px);
+            padding: 0.75rem 1.25rem 1.25rem;
+            overflow: auto;
+        }
+
+        .dialog-member-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+        }
+
+        .dialog-member-list li {
+            border-bottom: 1px solid #eef2f8;
+        }
+
+        @media (max-width: 520px) {
+            .dialog-member-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
         /* Nested organization categories */
 
         .category-block {
@@ -236,11 +387,25 @@
         }
 
         .category-heading {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             margin: 0 0 1rem;
+            padding: 0 0 0.75rem;
             color: var(--foreground);
-            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.2rem;
             font-weight: 600;
             letter-spacing: -0.025em;
+        }
+
+        .category-heading::before {
+            content: "";
+            width: 4px;
+            height: 1.1em;
+            flex: 0 0 auto;
+            border-radius: 4px;
+            background: var(--accent);
         }
 
         .category-grid {
@@ -392,7 +557,7 @@
                 {{ $companyPath := printf `documents/%s/%s` $topFolder $company }}
                 {{ $linksFile := printf `%s/links.yaml` $companyPath }}
 
-                <section class="organization-card">
+                <section class="organization-card" data-company="{{ $company }}">
                     <h2 class="company-heading">
                         <picture>
                             <source srcset="{{ printf `images/%s.svg` $company | relURL }}" type="image/svg+xml">
@@ -401,10 +566,11 @@
                             <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
                                 class="company-logo" onerror="this.style.display='none'">
                         </picture>
-                        {{ $company }}
+                        <span class="company-name">{{ $company }}</span>
+                        <span class="resource-count"></span>
                     </h2>
 
-                    <ul>
+                    <ul class="resource-list">
                         {{ range os.ReadDir $companyPath }}
                         {{ if and (not .IsDir) (strings.HasSuffix (lower .Name) `.pdf`) }}
                         {{ $url := relURL (printf `documents/%s/%s/%s` $topFolder $company .Name) }}
@@ -456,7 +622,7 @@
         {{ $companyPath := $topPath }}
         {{ $linksFile := printf `%s/links.yaml` $companyPath }}
 
-        <section class="organization-card">
+        <section class="organization-card" data-company="{{ $company }}">
             <h2 class="company-heading">
                 <picture>
                 <source srcset="{{ printf `images/%s.svg` $company | relURL }}" type="image/svg+xml">
@@ -465,10 +631,11 @@
                     <img src="{{ printf `images/%s.jpg` $company | relURL }}" alt="{{ $company }} logo"
                         class="company-logo" onerror="this.style.display='none'">
                 </picture>
-                {{ $company }}
+                <span class="company-name">{{ $company }}</span>
+                <span class="resource-count"></span>
             </h2>
 
-            <ul>
+            <ul class="resource-list">
                 {{ range os.ReadDir $companyPath }}
                 {{ if and (not .IsDir) (strings.HasSuffix (lower .Name) `.pdf`) }}
                 {{ $url := relURL (printf `documents/%s` .Name) }}
@@ -526,6 +693,133 @@
             const sections = [...companies.querySelectorAll('section.organization-card')];
             const empty = document.getElementById('empty');
             const count = document.getElementById('count');
+            const inlineLimit = 10;
+
+            sections.forEach((section, index) => {
+                const list = section.querySelector(':scope > .resource-list');
+                if (!list) return;
+
+                const items = [...list.querySelectorAll(':scope > li')];
+                if (items.length <= inlineLimit) return;
+
+                const company = section.dataset.company || 'Organization';
+                const dialogId = `resource-dialog-${index}`;
+                const dialog = document.createElement('dialog');
+                dialog.className = 'resource-dialog document-dialog';
+                dialog.id = dialogId;
+                dialog.setAttribute('aria-labelledby', `${dialogId}-heading`);
+
+                const header = document.createElement('div');
+                header.className = 'resource-dialog-header';
+
+                const titleBlock = document.createElement('div');
+                const title = document.createElement('h2');
+                title.className = 'resource-dialog-heading';
+                title.id = `${dialogId}-heading`;
+                title.textContent = company;
+
+                const caption = document.createElement('p');
+                caption.className = 'resource-dialog-caption';
+                caption.textContent = 'Additional documents and links';
+                titleBlock.append(title, caption);
+
+                const close = document.createElement('button');
+                close.className = 'resource-dialog-close';
+                close.type = 'button';
+                close.textContent = 'Close';
+                close.addEventListener('click', () => dialog.close());
+                header.append(titleBlock, close);
+
+                const overflowList = document.createElement('ul');
+                overflowList.className = 'resource-list dialog-resource-list';
+                items.slice(inlineLimit).forEach(item => overflowList.append(item));
+                dialog.append(header, overflowList);
+                section.append(dialog);
+
+                const more = document.createElement('button');
+                more.className = 'resource-more';
+                more.type = 'button';
+                more.setAttribute('aria-haspopup', 'dialog');
+                more.setAttribute('aria-controls', dialogId);
+                more.addEventListener('click', () => dialog.showModal());
+                list.after(more);
+                dialog.addEventListener('click', event => {
+                    if (event.target === dialog) dialog.close();
+                });
+            });
+
+            sections.forEach((section, index) => {
+                const directory = section.querySelector('.member-directory');
+                if (!directory) return;
+
+                const groups = [...directory.querySelectorAll(':scope > .member-group')];
+                const members = groups.flatMap(group => [...group.querySelectorAll(':scope > .member-list > li')]);
+                if (members.length <= inlineLimit) return;
+
+                const company = section.dataset.company || 'Organization';
+                const dialogId = `member-dialog-${index}`;
+                const dialog = document.createElement('dialog');
+                dialog.className = 'resource-dialog member-dialog';
+                dialog.id = dialogId;
+                dialog.setAttribute('aria-labelledby', `${dialogId}-heading`);
+
+                const header = document.createElement('div');
+                header.className = 'resource-dialog-header';
+
+                const titleBlock = document.createElement('div');
+                const title = document.createElement('h2');
+                title.className = 'resource-dialog-heading';
+                title.id = `${dialogId}-heading`;
+                title.textContent = company;
+
+                const caption = document.createElement('p');
+                caption.className = 'resource-dialog-caption';
+                caption.textContent = 'Additional consortium members';
+                titleBlock.append(title, caption);
+
+                const close = document.createElement('button');
+                close.className = 'resource-dialog-close';
+                close.type = 'button';
+                close.textContent = 'Close';
+                close.addEventListener('click', () => dialog.close());
+                header.append(titleBlock, close);
+
+                const content = document.createElement('div');
+                content.className = 'dialog-member-content';
+                const memberLists = new Map();
+                members.slice(inlineLimit).forEach(member => {
+                    const group = member.closest('.member-group');
+                    const letter = group.querySelector('.member-letter').textContent.trim();
+                    let list = memberLists.get(letter);
+
+                    if (!list) {
+                        const overflowGroup = document.createElement('div');
+                        overflowGroup.className = 'member-group';
+                        const heading = document.createElement('div');
+                        heading.className = 'member-letter';
+                        heading.textContent = letter;
+                        list = document.createElement('ul');
+                        list.className = 'member-list dialog-member-list';
+                        overflowGroup.append(heading, list);
+                        content.append(overflowGroup);
+                        memberLists.set(letter, list);
+                    }
+
+                    list.append(member);
+                });
+
+                const more = document.createElement('button');
+                more.className = 'resource-more member-more';
+                more.type = 'button';
+                more.setAttribute('aria-haspopup', 'dialog');
+                more.setAttribute('aria-controls', dialogId);
+                more.addEventListener('click', () => dialog.showModal());
+                directory.append(more, dialog);
+                dialog.append(header, content);
+                dialog.addEventListener('click', event => {
+                    if (event.target === dialog) dialog.close();
+                });
+            });
 
             function filterDocuments() {
                 const query = search.value.trim().toLowerCase();
@@ -533,8 +827,7 @@
                 let visibleResults = 0;
 
                 sections.forEach(section => {
-                    const heading = section.querySelector('h2');
-                    const company = heading ? heading.textContent.trim().toLowerCase() : '';
+                    const company = (section.dataset.company || '').toLowerCase();
                     const items = [...section.querySelectorAll('li')];
                     const organizationMatches = !query || company.includes(query);
                     let hasMatches = organizationMatches;
@@ -551,6 +844,34 @@
                             visibleResults++;
                         }
                     });
+
+                    const resourceItems = [...section.querySelectorAll('.resource-list > li')];
+                    const visibleResources = resourceItems
+                        .filter(item => !item.hidden).length;
+                    const resourceBadge = section.querySelector('.resource-count');
+                    if (resourceBadge) {
+                        resourceBadge.textContent = `${visibleResources} ${visibleResources === 1 ? 'item' : 'items'}`;
+                    }
+
+                    const dialog = section.querySelector('.document-dialog');
+                    const more = section.querySelector('.resource-more:not(.member-more)');
+                    if (dialog && more) {
+                        const visibleOverflow = [...dialog.querySelectorAll('.resource-list > li')]
+                            .filter(item => !item.hidden).length;
+                        more.textContent = `View more (${visibleOverflow})`;
+                        more.hidden = visibleOverflow === 0;
+                        if (dialog.open && visibleOverflow === 0) dialog.close();
+                    }
+
+                    const memberDialog = section.querySelector('.member-dialog');
+                    const memberMore = section.querySelector('.member-more');
+                    if (memberDialog && memberMore) {
+                        const visibleOverflow = [...memberDialog.querySelectorAll('.dialog-member-list > li')]
+                            .filter(item => !item.hidden).length;
+                        memberMore.textContent = `View more (${visibleOverflow})`;
+                        memberMore.hidden = visibleOverflow === 0;
+                        if (memberDialog.open && visibleOverflow === 0) memberDialog.close();
+                    }
 
                     section.querySelectorAll('.member-group').forEach(group => {
                         const hasVisibleMembers = [...group.querySelectorAll('li')]
